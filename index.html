@@ -1,88 +1,739 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#14110f">
+  <meta name="theme-color" content="#140705">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Candle Magick Workshop · The Moon Goddess</title>
-  <meta name="description" content="Learn the art of candle magick with Deeksha Guglani. Two live theory sessions, one guided practical, and an optional ritual kit delivered before you begin. Batch 6 enrollment open.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%2314110f'/%3E%3Cpath d='M40 12a22 22 0 1 0 12 34A23 23 0 0 1 40 12Z' fill='%23d8b78a'/%3E%3C/svg%3E">
-  <link rel="preload" href="assets/font-2.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/fonts.css">
-  <link rel="stylesheet" href="styles.css?v=4">
-  <script src="script.js?v=3" defer></script>
+  <title>Candle Magick Workshop | Deeksha.witch</title>
+  <meta name="description" content="Learn candle magick live on Zoom with Deeksha Guglani. Two theory sessions, one guided practical, and a full ritual kit delivered before you begin. Batch 9 enrollment open.">
+  <link rel="canonical" href="https://workshop.themoongoddess.in/">
+  <!-- What WhatsApp, Instagram and Google show when this link is shared -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deeksha.witch">
+  <meta property="og:url" content="https://workshop.themoongoddess.in/">
+  <meta property="og:title" content="Candle magick, taught properly. Batch 9 is open.">
+  <meta property="og:description" content="Three live sessions on Zoom with Deeksha. Book the Initiation and the whole kit reaches your door first.">
+  <meta property="og:image" content="https://workshop.themoongoddess.in/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deeksha's altar: rings of lit figure candles in brass bowls among rose petals">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <!-- The altar photo is the first thing seen, so it is fetched before anything else. -->
+  <link rel="preload" as="image" href="assets/altar-hero-small.webp" type="image/webp" media="(max-width: 700px)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/altar-hero.webp" type="image/webp" media="(min-width: 701px)" fetchpriority="high">
+  <link rel="preload" href="assets/rozha-one.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/deeksha-fraktur.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=10">
+  <script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'WebGLRenderingContext'in window){document.documentElement.classList.add('lighting');setTimeout(function(){document.documentElement.classList.remove('lighting')},5000)}</script>
+  <script src="altar.js?v=3" defer></script>
+  <script src="script.js?v=8" defer></script>
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://workshop.themoongoddess.in/#org",
+   "name": "Deeksha.witch",
+   "alternateName": "The Moon Goddess",
+   "url": "https://themoongoddess.in",
+   "logo": "https://workshop.themoongoddess.in/assets/icon-512.png",
+   "email": "work@themoongoddess.in",
+   "sameAs": [
+    "https://www.instagram.com/deeksha.witch/"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://workshop.themoongoddess.in/#deeksha",
+   "name": "Deeksha Guglani",
+   "jobTitle": "Witch, priestess, apothecary",
+   "image": "https://workshop.themoongoddess.in/assets/portrait.webp",
+   "sameAs": [
+    "https://www.instagram.com/deeksha.witch/"
+   ],
+   "worksFor": {
+    "@id": "https://workshop.themoongoddess.in/#org"
+   }
+  },
+  {
+   "@type": "Course",
+   "@id": "https://workshop.themoongoddess.in/#course",
+   "name": "Candle Magick Workshop",
+   "url": "https://workshop.themoongoddess.in/",
+   "image": "https://workshop.themoongoddess.in/assets/share.jpg",
+   "description": "Learn candle magick live on Zoom with Deeksha Guglani. Two theory sessions, one guided practical, a Grimoire PDF, and a full ritual kit with the Initiation.",
+   "provider": {
+    "@id": "https://workshop.themoongoddess.in/#org"
+   },
+   "teaches": [
+    "Candle colours and shapes",
+    "Herbal and oil correspondences",
+    "Petition writing",
+    "Lunar and planetary timing",
+    "Ritual structure",
+    "Flame reading"
+   ],
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "The Initiation",
+     "price": 12999,
+     "priceCurrency": "INR",
+     "url": "https://rzp.io/rzp/WhAdvJ9",
+     "category": "Paid",
+     "availability": "https://schema.org/InStock"
+    },
+    {
+     "@type": "Offer",
+     "name": "The Course",
+     "price": 6999,
+     "priceCurrency": "INR",
+     "url": "https://rzp.io/rzp/qauitSBk",
+     "category": "Paid",
+     "availability": "https://schema.org/InStock"
+    },
+    {
+     "@type": "Offer",
+     "name": "The Grimoire",
+     "price": 3499,
+     "priceCurrency": "INR",
+     "url": "https://rzp.io/rzp/L8DKdmy",
+     "category": "Paid",
+     "availability": "https://schema.org/InStock"
+    }
+   ],
+   "hasCourseInstance": [
+    {
+     "@type": "CourseInstance",
+     "name": "Batch 9",
+     "courseMode": "Online",
+     "instructor": {
+      "@id": "https://workshop.themoongoddess.in/#deeksha"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "When do the live classes happen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Three live sessions over Zoom: two full days of theory, then one practical day. Dates are announced once enrollment closes. The practical day is scheduled only after every student in the Initiation batch has received their kit. Please keep all three days available; the practical day may be later than the theory days."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I cannot make the dates once they are announced?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can move to the next batch once, as long as you tell me at least one week before day one."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is this for beginners or experienced practitioners?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Both. If you are new to spellwork, the theory days give you a clear foundation. If you already perform spells, you can deepen your understanding and refine your practice. The practical day brings everyone into the work together."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will the sessions be recorded?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "I plan to record all three live sessions, unless a technical issue prevents it. Recordings are shared only with enrolled students who miss a class because of an emergency. Please plan to attend live, since a recording cannot be guaranteed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does the kit take, and can it ship outside India?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Kits usually leave within 8 to 12 working days, and yours reaches you before the practical day. I ship within India and internationally. International shipping is available at a nominal extra cost."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "I am taking the Course without the kit. What do I need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Your own candles, herbs and oils for the practical day. The theory days teach you which ones to choose and why."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I upgrade to another option later?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You can upgrade from the Grimoire to the Course, or from the Course to the Initiation, by paying the difference, as long as kits are still available and live sessions haven't closed. Write in to receive a private upgrade link."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many spells will I learn?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You'll learn how to build and perform candle workings, rather than a fixed number of spells to copy. The framework can be applied to intentions including love, money, road opening and cord cutting."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What kinds of spells are not included?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Demonology-based spells are not taught or advocated in this workshop."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it safe to do this at home?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, with care. The grimoire has its own section on setting up your altar and on fire safety. The first rule is the simplest one: never leave a burning candle unattended."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will I have guidance after the classes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Each batch has a dedicated student group where you can connect and ask questions as you continue your practice. I also personally answer your questions after the live classes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I only want the PDF?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "That's what The Grimoire is for: the full written grimoire as a PDF, with no live sessions or kit. Read at your own pace and return when you're ready for the live work."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="announcement"><span class="announcement-label"><span class="status-dot" aria-hidden="true"></span> THE CIRCLE IS OPEN</span><span class="announcement-message">Batch 6 enrollment now open</span></div>
-  <header class="header">
-    <div class="nav-wrap">
-      <a class="brand" href="#" aria-label="The Moon Goddess home"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M28 5a18 18 0 1 0 12 28A19 19 0 0 1 28 5Z"/><path class="star" d="m32 10 1.8 5.2L39 17l-5.2 1.8L32 24l-1.8-5.2L25 17l5.2-1.8Z"/></svg><span>THE MOON GODDESS<small>THE ART OF INTENTIONAL PRACTICE</small></span></a>
-      <nav class="desktop-nav" aria-label="Main navigation"><a href="#journey">The experience</a><a href="#kit">The ritual kit</a><a href="#guide">Your guide</a></nav>
-      <a class="nav-cta" href="#tiers">Enter the circle <span aria-hidden="true">↗</span></a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="amber" x1="0" x2="1"><stop offset="0" stop-color="#2e1305"/><stop offset=".26" stop-color="#8f4614"/><stop offset=".5" stop-color="#c8752e"/><stop offset=".8" stop-color="#6a300c"/><stop offset="1" stop-color="#2a1004"/></linearGradient>
+      <linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#4a2c10"/><stop offset=".35" stop-color="#f0cf8a"/><stop offset=".6" stop-color="#b98443"/><stop offset="1" stop-color="#4a2c10"/></linearGradient>
+      <!-- An amber dropper bottle: rubber bulb, gold collar, oil up to the shoulder, the glass pipette showing through. -->
+      <linearGradient id="paper-round" x1="0" x2="1"><stop offset="0" stop-color="#6f5636"/><stop offset=".07" stop-color="#b59c75"/><stop offset=".2" stop-color="#e6d6b9"/><stop offset=".4" stop-color="#f8f0e0"/><stop offset=".62" stop-color="#f0e3cb"/><stop offset=".84" stop-color="#cbb48d"/><stop offset=".95" stop-color="#957a53"/><stop offset="1" stop-color="#5d4628"/></linearGradient>
+      <!-- The label runs edge to edge and curves with the bottle, so it reads as wrapped round it -->
+      <g id="label">
+        <path d="M6 62q24 7.500 48 0v24q-24 7.500-48 0z" fill="#1c0a02" opacity=".5" transform="translate(0 1.200)"/>
+        <path d="M6 61q24 7.500 48 0v24q-24 7.500-48 0z" fill="url(#paper-round)"/>
+        <path d="M6 63.600q24 7.500 48 0M6 82.400q24 7.500 48 0" fill="none" stroke="#8a5a1f" stroke-width=".75" opacity=".9"/>
+      </g>
+      <path id="label-line" d="M6 75.700q24 7.500 48 0" fill="none"/>
+      <g id="bottle">
+        <path d="M23 20V6c0-8 14-8 14 0v14z" fill="#1c1210"/><path d="M26.500 6c0-3 2-4.500 3.500-4.500M26.500 9v8" fill="none" stroke="#7a6a62" stroke-width="1.600" stroke-linecap="round" opacity=".7"/>
+        <path d="M18 19h24v13H18z" fill="url(#gold)"/><path d="M18 23.500h24M18 28h24" stroke="#3f250d" opacity=".55"/><path d="M18 19.500h24" stroke="#fbe7b4" opacity=".6"/>
+        <path d="M6 48c0-9 14-8 16-16h16c2 8 16 7 16 16v50c0 4-3 6-7 6H13c-4 0-7-2-7-6z" fill="url(#amber)"/>
+        <path d="M9 55h42v42c0 3-2 4-5 4H14c-3 0-5-1-5-4z" fill="#3d1603" opacity=".45"/><path d="M9 55q21 3.500 42 0" fill="none" stroke="#f3bd78" opacity=".55"/>
+        <path d="M30 32v60" stroke="#ffe2b0" stroke-width="2.200" opacity=".17"/>
+        <path d="M11.500 50c-1 16-1 32 0 46c2.600-14 2.600-30 0-46z" fill="#ffe2b0" opacity=".6"/><path d="M24 35c-2 5-9 7-12 11" fill="none" stroke="#ffe2b0" stroke-width="1.400" stroke-linecap="round" opacity=".4"/><path d="M49.500 52v42" stroke="#ffe2b0" opacity=".2"/>
+      </g>
+    </defs>
+  </svg>
+
+  <aside class="notice" aria-label="Enrollment"><p><span>Batch 9 is open.</span> <span class="notice-wide">Batch 8 is fully booked.</span> <span class="notice-phone">Kits are limited each round.</span> <a class="notice-link" href="https://rzp.io/rzp/WhAdvJ9" target="_blank" rel="noopener" data-tier="tier_3_initiation" data-loc="notice_bar">Book the Initiation</a></p></aside>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="wordmark" href="#" aria-label="Deeksha.witch, back to top">Deeksha.witch</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#initiation">The kit</a>
+        <a href="#days">The three days</a>
+        <a href="#grimoire">The Grimoire</a>
+        <a href="#deeksha">Your teacher</a>
+        <a href="#tiers">Prices</a>
+        <a href="#faq">Questions</a>
+        <a class="btn btn-clay" href="https://rzp.io/rzp/WhAdvJ9" target="_blank" rel="noopener" data-tier="tier_3_initiation" data-loc="menu">Book the Initiation <span class="btn-price">₹12,999</span></a>
+      </nav>
+      <a class="btn btn-clay btn-small" href="https://rzp.io/rzp/WhAdvJ9" target="_blank" rel="noopener" data-tier="tier_3_initiation" data-loc="header">Book the Initiation</a>
     </div>
+    <!-- How far down the page you are. On wide screens the candle at the edge does this instead. -->
+    <div class="read-line" aria-hidden="true"><i></i></div>
   </header>
+
   <main id="main">
+
+    <!-- The altar. altar.js relights this photo candle by candle. -->
     <section class="hero" aria-labelledby="hero-heading">
-      <picture class="hero-image"><source media="(max-width: 700px)" srcset="assets/altar-hero-small.webp"><img src="assets/altar-hero.webp" alt="Candlelit altar with colorful ritual candles, glowing brass bowls, rose petals, and a mirror reflection" width="1536" height="1024" fetchpriority="high"></picture>
-      <div class="hero-shade"></div>
-      <div class="hero-orbit" aria-hidden="true"><span>✦</span></div>
-      <div class="container hero-inner">
-        <div class="eyebrow"><span class="short-rule"></span> CANDLE MAGICK WORKSHOP</div>
-        <h1 id="hero-heading">Some things<br>begin with<br><em>a flame.</em></h1>
-        <p class="hero-description">Turn intention into a living practice. Learn the art of candle magick with Deeksha Guglani, across three deeply practical live sessions.</p>
-        <div class="hero-actions"><a class="button button-gold" href="#tiers">Find your doorway <span aria-hidden="true">↗</span></a><button class="watch-button" type="button" data-video><span class="play-icon" aria-hidden="true">▶</span><span>A word from Deeksha<small>Meet your guide</small></span></button></div>
-        <div class="hero-note"><span aria-hidden="true">✧</span> Real tools. Guided practice. Your own beginning.</div>
+      <div class="hero-photo">
+        <picture>
+          <source media="(max-width: 700px)" srcset="assets/altar-hero-small.webp">
+          <img src="assets/altar-hero.webp" alt="Deeksha's altar: red, orange and blue figure candles burning on brass bowls inside a ring of rose petals and herbs, reflected in a mirror" width="1536" height="1024" fetchpriority="high">
+        </picture>
       </div>
-      <div class="hero-caption" aria-hidden="true"><span>AT DEEKSHA’S ALTAR</span><i>A small flame. A profound beginning.</i></div>
+      <div class="wrap hero-row">
+        <div class="hero-copy">
+          <h1 id="hero-heading"><span>Candle magick,</span> <span>taught properly.</span></h1>
+          <p class="hero-lede">A live workshop on Zoom with me, Deeksha. Two days of theory, then one day where you cast alongside me. Book the Initiation and the whole kit reaches your door first.</p>
+          <div class="hero-actions">
+            <a class="btn btn-clay btn-large" href="https://rzp.io/rzp/WhAdvJ9" target="_blank" rel="noopener" data-tier="tier_3_initiation" data-loc="hero">Book the Initiation <span class="btn-price">₹12,999</span></a>
+            <a class="link-quiet" href="#tiers">See all three options, from ₹3,499</a>
+          </div>
+          <button class="video-link" type="button" data-video><span class="play" aria-hidden="true"></span>Watch me explain the workshop</button>
+        </div>
+        <p class="hero-play" hidden><span>This is my altar. You can put out any flame, and light it again.</span> <button type="button" id="hero-candles">Put them all out</button></p>
+      </div>
     </section>
-    <div class="experience-strip"><div class="container strip-grid"><div><span class="strip-symbol" aria-hidden="true">☼</span><p><strong>Three live sessions</strong><span>Two theory days. One practical.</span></p></div><div><span class="strip-symbol" aria-hidden="true">✧</span><p><strong>A practice to make your own</strong><span>From correspondences to casting.</span></p></div><div><span class="strip-symbol" aria-hidden="true">☾</span><p><strong>Tools, before you begin</strong><span>Initiation kit delivered before practical day.</span></p></div></div></div>
 
-    <section class="intro section-pad" aria-labelledby="intro-heading"><div class="container intro-grid"><div><span class="eyebrow">BEYOND THE AESTHETIC</span><h2 id="intro-heading">Don't just light a candle.<br><em>Know what you're doing.</em></h2></div><div class="intro-copy"><p>The work is knowing why you choose a candle, what you dress it with, and how to read the flame once you’ve spoken to it.</p><p>This is a working grimoire brought to life. A space to understand the craft, ask your questions, and put what you learn into practice.</p><a class="text-link" href="#journey">Discover the experience <span aria-hidden="true">↘</span></a></div></div></section>
+    <section class="initiation" id="initiation" aria-labelledby="initiation-heading">
+      <div class="wrap initiation-head">
+        <h2 id="initiation-heading">The Initiation is the course, plus everything you will cast with.</h2>
+        <p>I source, pack and bless every kit myself before it ships. It reaches you before practical day, so you light your first candle with me, with the right tools in your hands.</p>
+      </div>
 
-    <section class="journey section-pad" id="journey" aria-labelledby="journey-heading"><div class="container"><div class="section-heading"><div><span class="eyebrow">THE EXPERIENCE · LIVE ON ZOOM</span><h2 id="journey-heading">Learn the language.<br><em>Then work the magick.</em></h2></div><p>Two days to understand the craft.<br>One day to bring it to life, together.</p></div><div class="session-grid">
-      <article class="session"><div class="session-top"><span class="session-num">01</span><span class="pill">THEORY</span></div><div class="session-glyph" aria-hidden="true">✴</div><span class="eyebrow">DAY ONE</span><h3>The foundations</h3><p>Understand the five elements, candle colors, herbal correspondences, and oils. Learn which tools to choose, when, and why.</p><div class="session-foot">The meaning behind every element</div></article>
-      <article class="session"><div class="session-top"><span class="session-num">02</span><span class="pill">THEORY</span></div><div class="session-glyph" aria-hidden="true">☾</div><span class="eyebrow">DAY TWO</span><h3>Build the working</h3><p>Explore lunar timing, planetary days, anointing, dressing, petition writing, and ritual structure, from opening to closing.</p><div class="session-foot">Intention, given structure</div></article>
-      <article class="session"><div class="session-top"><span class="session-num">03</span><span class="pill">PRACTICAL</span></div><div class="session-glyph flame-glyph" aria-hidden="true"><svg viewBox="0 0 48 60"><path d="M25 3C27 17 40 23 39 36c0 12-7 20-16 20S8 48 9 37c0-10 8-16 9-24 4 8 2 12 5 14 6-5 3-16 2-24Z"/><path d="M25 30c1 7 8 11 7 17-1 5-4 9-9 9s-8-4-8-9c0-6 6-9 10-17Z"/></svg></div><span class="eyebrow">DAY THREE</span><h3>Your guided working</h3><p>I’ll guide you as you cleanse, dress, and light your candle. Learn to read your flame, close the working, and observe what follows.</p><div class="session-foot">Your first guided, live working</div></article>
-    </div><div class="schedule-note"><span aria-hidden="true">✧</span><p>Dates are announced after enrollment closes. The practical takes place after every Initiation student receives their kit. Please plan to attend live.</p></div></div></section>
+      <div class="cabinet">
+        <div class="cabinet-in">
+          <h3><b>20</b> candles</h3>
+          <p class="shelf-note">Ten colours, two of each. One to work with, one to keep for your altar. Choose a colour to see what it is worked for.</p>
+          <ul class="candles">
+            <li><button class="pair" type="button" aria-pressed="false" style="--c:#f3ecdf" data-name="White" data-work="Clarity, cleansing, peace and protection. It can stand in for any other colour."><span class="wax"><i class="flame"></i></span><span class="wax"><i class="flame"></i></span><b>White</b></button></li>
+            <li><button class="pair" type="button" aria-pressed="false" style="--c:#2b2523" data-name="Black" data-work="Protection, banishing, reversal and absorbing negativity."><span class="wax"><i class="flame"></i></span><span class="wax"><i class="flame"></i></span><b>Black</b></button></li>
+            <li><button class="pair" type="button" aria-pressed="true" style="--c:#b01f2b" data-name="Red" data-work="Passion, strength, courage and action."><span class="wax"><i class="flame"></i></span><span class="wax"><i class="flame"></i></span><b>Red</b></button></li>
+            <li><button class="pair" type="button" aria-pressed="false" style="--c:#e39bb0" data-name="Pink" data-work="Love, emotional healing, connection and harmony."><span class="wax"><i class="flame"></i></span><span class="wax"><i class="flame"></i></span><b>Pink</b></button></li>
+            <li><button class="pair" type="button" aria-pressed="false" style="--c:#3d7a48" data-name="Green" data-work="Money, growth, health and stability."><span class="wax"><i class="flame"></i></span><span class="wax"><i class="flame"></i></span><b>Green</b></button></li>
+            <li><button class="pair" type="button" aria-pressed="false" style="--c:#3358a8" data-name="Blue" data-work="Calm, communication, healing and truth."><span class="wax"><i class="flame"></i></span><span class="wax"><i class="flame"></i></span><b>Blue</b></button></li>
+            <li><button class="pair" type="button" aria-pressed="false" style="--c:#e3bd3c" data-name="Yellow" data-work="Confidence, focus, learning and creativity."><span class="wax"><i class="flame"></i></span><span class="wax"><i class="flame"></i></span><b>Yellow</b></button></li>
+            <li><button class="pair" type="button" aria-pressed="false" style="--c:#dd742b" data-name="Orange" data-work="Success, opportunity, attraction and motivation."><span class="wax"><i class="flame"></i></span><span class="wax"><i class="flame"></i></span><b>Orange</b></button></li>
+            <li><button class="pair" type="button" aria-pressed="false" style="--c:#69408c" data-name="Purple" data-work="Intuition, power, authority and spiritual alignment."><span class="wax"><i class="flame"></i></span><span class="wax"><i class="flame"></i></span><b>Purple</b></button></li>
+            <li><button class="pair" type="button" aria-pressed="false" style="--c:#7a4526" data-name="Brown" data-work="Grounding, home and steadiness."><span class="wax"><i class="flame"></i></span><span class="wax"><i class="flame"></i></span><b>Brown</b></button></li>
+          </ul>
+          <p class="colour-card" aria-live="polite"><b id="colour-name">Red</b> <span id="colour-work">Passion, strength, courage and action.</span></p>
 
-    <section class="kit section-pad" id="kit" aria-labelledby="kit-heading"><div class="container kit-layout"><div class="kit-visual"><img src="assets/blue-candle.webp" alt="A blue figure candle burning on Deeksha’s altar, surrounded by warm candlelight" width="780" height="1387" loading="lazy" decoding="async"><div class="kit-frame" aria-hidden="true"></div><div class="kit-visual-label"><span class="eyebrow">THE INITIATION</span><p>A moment from<br><em>my practice.</em></p></div><span class="image-note">From my practice · kit contents listed alongside</span></div><div class="kit-copy"><span class="eyebrow">A PRACTICE YOU CAN HOLD</span><h2 id="kit-heading">From my altar<br><em>to yours.</em></h2><p class="section-description">Curated, sourced, and blessed by me before it ships. The Initiation kit gives you the tools to work through the entire grimoire.</p><div class="kit-content"><details><summary><span class="kit-count">20</span><span>Candles in every color<small>Ten colors. Two of each.</small></span><span class="plus" aria-hidden="true">+</span></summary><p>White, black, red, pink, green, blue, yellow, orange, purple, and brown. One to work with, one to keep for your altar.</p></details><details><summary><span class="kit-count">14</span><span>Ritual herbs<small>The botanicals of the grimoire.</small></span><span class="plus" aria-hidden="true">+</span></summary><p>Basil, bay leaf, cinnamon, nutmeg, rosemary, sage, rose, clove, chilli flakes, brown sugar, camphor, frankincense, myrrh, and mustard seeds.</p></details><details><summary><span class="kit-count">08</span><span>Anointing oils<small>2–5 ml each. For practice and beyond.</small></span><span class="plus" aria-hidden="true">+</span></summary><p>Cinnamon, patchouli, rose, ylang ylang, lavender, peppermint, lemon, and olive.</p></details></div><p class="shipping-note"><span aria-hidden="true">↗</span> Ships across India &amp; internationally<br>International shipping at a nominal extra cost · arrives before practical day</p><a class="text-link" href="#tiers">Explore the Initiation <span aria-hidden="true">→</span></a></div></div></section>
+          <h3><b>8</b> anointing oils, 15 ml each</h3>
+          <ul class="oils">
+            <li><svg viewBox="4 0 52 105" role="img" aria-label="Cinnamon"><use href="#bottle"/><use href="#label"/><text><textPath href="#label-line" startOffset="50%">Cinnamon</textPath></text></svg></li>
+            <li><svg viewBox="4 0 52 105" role="img" aria-label="Patchouli"><use href="#bottle"/><use href="#label"/><text><textPath href="#label-line" startOffset="50%">Patchouli</textPath></text></svg></li>
+            <li><svg viewBox="4 0 52 105" role="img" aria-label="Rose"><use href="#bottle"/><use href="#label"/><text><textPath href="#label-line" startOffset="50%">Rose</textPath></text></svg></li>
+            <li><svg viewBox="4 0 52 105" role="img" aria-label="Ylang ylang"><use href="#bottle"/><use href="#label"/><text><textPath href="#label-line" startOffset="50%">Ylang ylang</textPath></text></svg></li>
+            <li><svg viewBox="4 0 52 105" role="img" aria-label="Lavender"><use href="#bottle"/><use href="#label"/><text><textPath href="#label-line" startOffset="50%">Lavender</textPath></text></svg></li>
+            <li><svg viewBox="4 0 52 105" role="img" aria-label="Peppermint"><use href="#bottle"/><use href="#label"/><text><textPath href="#label-line" startOffset="50%">Peppermint</textPath></text></svg></li>
+            <li><svg viewBox="4 0 52 105" role="img" aria-label="Lemon"><use href="#bottle"/><use href="#label"/><text><textPath href="#label-line" startOffset="50%">Lemon</textPath></text></svg></li>
+            <li><svg viewBox="4 0 52 105" role="img" aria-label="Olive"><use href="#bottle"/><use href="#label"/><text><textPath href="#label-line" startOffset="50%">Olive</textPath></text></svg></li>
+          </ul>
 
-    <section class="guide section-pad" id="guide" aria-labelledby="guide-heading"><div class="container guide-layout"><div class="portrait-wrap"><div class="portrait-border"></div><img src="assets/portrait.webp" width="349" height="621" alt="Deeksha Guglani, workshop guide and founder of The Moon Goddess" loading="lazy" decoding="async"><span class="portrait-star" aria-hidden="true">✧</span><p>Deeksha Guglani<span>WITCH · PRIESTESS · APOTHECARY</span></p></div><div class="guide-copy"><span class="eyebrow">THE WOMAN BEHIND THE WORK</span><h2 id="guide-heading">Practiced.<br><em>Not just theorized.</em></h2><blockquote>“This workshop is what I would have wanted when I started.”</blockquote><p>I’m Deeksha. Before I taught this work, I lived it. The spells in this grimoire are workings I’ve cast in my own life; the correspondences are ones I’ve tested in my own practice.</p><p>I work daily with Shiva, Shakti, Hekate, Isis, and Circe. I founded The Moon Goddess and Trigandha from my own altar room. For me, the craft is a discipline. That’s how I teach it.</p><div class="guide-actions"><button class="text-link" type="button" data-video>Meet me in the practice <span aria-hidden="true">▷</span></button><a href="https://www.instagram.com/deeksha.witch/" target="_blank" rel="noopener" class="instagram-link">@deeksha.witch ↗</a></div></div></div></section>
+          <h3><b>14</b> ritual herbs</h3>
+          <ul class="drawers">
+            <li><span>Basil</span></li>
+            <li><span>Bay leaf</span></li>
+            <li><span>Cinnamon</span></li>
+            <li><span>Nutmeg</span></li>
+            <li><span>Rosemary</span></li>
+            <li><span>Sage</span></li>
+            <li><span>Rose</span></li>
+            <li><span>Clove</span></li>
+            <li><span>Chilli flakes</span></li>
+            <li><span>Brown sugar</span></li>
+            <li><span>Camphor</span></li>
+            <li><span>Frankincense</span></li>
+            <li><span>Myrrh</span></li>
+            <li><span>Mustard seeds</span></li>
+            <li class="wide"><span>Colour&nbsp;pens, jute&nbsp;rope</span></li>
+          </ul>
+          <p class="shelf-note">The pens are for writing petitions and sigils, the rope for knot and cord work.</p>
+        </div>
+      </div>
 
-    <section class="reviews section-pad" id="reviews" aria-labelledby="reviews-heading"><div class="container"><div class="section-heading"><div><span class="eyebrow">WORDS FROM THE CIRCLE</span><h2 id="reviews-heading">The practice, <em>in their words.</em></h2></div><p>Unedited messages from past students.<br>Select a message to read it in full.</p></div><div class="review-track" tabindex="0" role="region" aria-label="Student feedback gallery, scroll for more reviews">
-      <button class="review-card" data-review="1" type="button"><img src="assets/review-1-thumb.webp" alt="Student feedback: a student's candle working" width="400" height="640" loading="lazy" decoding="async"><span>A student's candle working <b aria-hidden="true">↗</b></span></button>
-      <button class="review-card" data-review="2" type="button"><img src="assets/review-2-thumb.webp" alt="Student feedback: a student's message, part 1" width="400" height="640" loading="lazy" decoding="async"><span>A student's message · 01 <b aria-hidden="true">↗</b></span></button>
-      <button class="review-card" data-review="3" type="button"><img src="assets/review-3-thumb.webp" alt="Student feedback: a student's message, part 2" width="400" height="640" loading="lazy" decoding="async"><span>A student's message · 02 <b aria-hidden="true">↗</b></span></button>
-      <button class="review-card" data-review="4" type="button"><img src="assets/review-4-thumb.webp" alt="Student feedback: workshop reflection, part 1" width="400" height="640" loading="lazy" decoding="async"><span>A workshop reflection · 01 <b aria-hidden="true">↗</b></span></button>
-      <button class="review-card" data-review="5" type="button"><img src="assets/review-5-thumb.webp" alt="Student feedback: workshop reflection, part 2" width="400" height="640" loading="lazy" decoding="async"><span>A workshop reflection · 02 <b aria-hidden="true">↗</b></span></button>
-      <button class="review-card" data-review="6" type="button"><img src="assets/review-6-thumb.webp" alt="Student feedback: a note from a student" width="400" height="640" loading="lazy" decoding="async"><span>A note from a student <b aria-hidden="true">↗</b></span></button>
-      <button class="review-card" data-review="7" type="button"><img src="assets/review-7-thumb.webp" alt="Student feedback: course feedback" width="400" height="640" loading="lazy" decoding="async"><span>Course feedback <b aria-hidden="true">↗</b></span></button>
-    </div><div class="review-controls"><span>REAL MESSAGES. REAL PRACTICE.</span><div><button class="round-button" id="reviews-prev" aria-label="Previous student reviews" type="button">←</button><button class="round-button" id="reviews-next" aria-label="Next student reviews" type="button">→</button></div></div></div></section>
+      <div class="wrap kit-buy">
+        <div>
+          <p class="kit-price">₹12,999</p>
+          <p>The kit, all three live sessions and the full written Grimoire as a PDF.</p>
+        </div>
+        <div>
+          <a class="btn btn-clay btn-large" href="https://rzp.io/rzp/WhAdvJ9" target="_blank" rel="noopener" data-tier="tier_3_initiation" data-loc="kit_section">Book the Initiation</a>
+          <p class="fine">Kits usually leave within 8 to 12 working days. I ship across India and internationally, with a nominal extra cost outside India. The cabinet above is a drawing, not a photo of the packed kit.</p>
+        </div>
+      </div>
+    </section>
 
-    <section class="pricing section-pad" id="tiers" aria-labelledby="pricing-heading"><div class="container"><div class="center-heading"><span class="eyebrow">THREE DOORWAYS. ONE PRACTICE.</span><h2 id="pricing-heading">How will <em>you begin?</em></h2><p>Start with the written word, learn with the circle,<br>or arrive with everything you need.</p></div><div class="tier-grid">
-      <article class="tier"><span class="eyebrow">01 / THE WRITTEN WORD</span><h3>The Grimoire</h3><p class="tier-summary">Your own pace. Your first doorway.</p><p class="price">₹2,499<span>PDF ONLY</span></p><ul><li>The full Candle Magick Grimoire PDF</li><li>Elemental, color, herb &amp; oil correspondences</li><li>Anointing, dressing &amp; petition writing</li><li>Flame reading, timing &amp; disposal</li></ul><p class="tier-fit">For independent study. No live sessions or kit.</p><a class="button button-outline" href="https://rzp.io/rzp/2T3nGXy" target="_blank" rel="noopener" data-tier="tier_1_grimoire">Get the Grimoire <span aria-hidden="true">↗</span></a></article>
-      <article class="tier"><span class="eyebrow">02 / THE LIVING PRACTICE</span><h3>The Course</h3><p class="tier-summary">Understand it. Then put it to work.</p><p class="price">₹5,999<span>PDF + LIVE SESSIONS</span></p><ul><li>The full Candle Magick Grimoire PDF</li><li>All three live Zoom sessions</li><li>Two theory days + one practical day</li><li>Guided workings &amp; flame reading</li><li>Dedicated student group &amp; questions</li></ul><p class="tier-fit">Bring your own candles, herbs, and oils.</p><a class="button button-outline" href="https://rzp.io/rzp/OgolkCst" target="_blank" rel="noopener" data-tier="tier_2_course">Join the Course <span aria-hidden="true">↗</span></a></article>
-      <article class="tier tier-featured"><div class="recommended">✦ THE COMPLETE EXPERIENCE</div><span class="eyebrow">03 / FULLY STEP INTO IT</span><h3>The Initiation</h3><p class="tier-summary">The knowledge. The tools. The circle.</p><p class="price">₹9,999<span>PDF + LIVE SESSIONS + KIT</span></p><ul><li>Everything included in The Course</li><li>The complete kit shipped to your door</li><li>20 candles · 14 herbs · 8 oils</li><li>Kit arrives before practical day</li><li>Your first workings, guided in real time</li></ul><p class="tier-fit">Limited kits this round. International shipping available at a nominal extra cost.</p><a class="button button-gold" href="https://rzp.io/rzp/RxuEcu6" target="_blank" rel="noopener" data-tier="tier_3_initiation">Claim the Initiation <span aria-hidden="true">↗</span></a></article>
-    </div><div class="pricing-notes"><span>Secure checkout via Razorpay ↗</span><span>Attend live · emergency recordings only if available</span></div><div class="batch-history"><span>Batches 1–4 <b>Completed</b></span><span>Batch 5 <b>Fully booked</b></span><span><i class="status-dot"></i> Batch 6 <b>Enrollment open</b></span></div></div></section>
+    <section class="days" id="days" aria-labelledby="days-heading">
+      <div class="wrap days-head">
+        <h2 id="days-heading"><span>Three live sessions.</span> <span>Two to&nbsp;learn&nbsp;it, one to&nbsp;do&nbsp;it.</span></h2>
+        <p>All three happen on Zoom. Please plan to attend live. If you are new to spellwork, the theory days give you a clear foundation.</p>
+      </div>
+      <div class="wrap days-grid">
+        <div class="days-pin">
+          <div class="stage" data-day="3">
+            <svg class="scene" viewBox="0 0 480 540" role="img" aria-label="One candle across the three days: first the tools, then dressed with symbols, oil and herbs, then lit">
+  <defs>
+    <linearGradient id="wx" x1="0" x2="1"><stop offset="0" stop-color="#5d0b1c"/><stop offset=".22" stop-color="#a81f33"/><stop offset=".42" stop-color="#cf3c4c"/><stop offset=".7" stop-color="#97182b"/><stop offset="1" stop-color="#480714"/></linearGradient>
+    <linearGradient id="br" x1="0" x2="1"><stop offset="0" stop-color="#3f250d"/><stop offset=".18" stop-color="#9a6a2a"/><stop offset=".34" stop-color="#e9c680"/><stop offset=".5" stop-color="#b98443"/><stop offset=".82" stop-color="#6a4216"/><stop offset="1" stop-color="#2f1a08"/></linearGradient>
+    <linearGradient id="brd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0c04" stop-opacity="0"/><stop offset=".7" stop-color="#1a0c04" stop-opacity=".28"/><stop offset="1" stop-color="#1a0c04" stop-opacity=".6"/></linearGradient>
+    <linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#2e1305"/><stop offset=".26" stop-color="#8a4313"/><stop offset=".5" stop-color="#b9682a"/><stop offset=".8" stop-color="#6a300c"/><stop offset="1" stop-color="#2a1004"/></linearGradient>
+    <linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9dc" stop-opacity="0"/><stop offset=".25" stop-color="#ffe9dc" stop-opacity=".8"/><stop offset=".7" stop-color="#ffe9dc" stop-opacity=".35"/><stop offset="1" stop-color="#ffe9dc" stop-opacity="0"/></linearGradient>
+    <radialGradient id="hal"><stop offset="0" stop-color="#ffd88c" stop-opacity=".95"/><stop offset=".18" stop-color="#f3a64a" stop-opacity=".55"/><stop offset=".5" stop-color="#b4521f" stop-opacity=".22"/><stop offset="1" stop-color="#b4521f" stop-opacity="0"/></radialGradient>
+    <radialGradient id="warm"><stop offset="0" stop-color="#ffdf9e" stop-opacity=".75"/><stop offset=".55" stop-color="#f0a450" stop-opacity=".22"/><stop offset="1" stop-color="#f0a450" stop-opacity="0"/></radialGradient>
+    <radialGradient id="spec"><stop offset="0" stop-color="#fff6d8" stop-opacity=".5"/><stop offset="1" stop-color="#fff6d8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="fl" cx=".5" cy=".72" r=".7"><stop offset="0" stop-color="#fffbe6"/><stop offset=".4" stop-color="#ffe08a"/><stop offset=".75" stop-color="#ffab3d"/><stop offset="1" stop-color="#ef6a1c"/></radialGradient>
+    <radialGradient id="tb" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#553017"/><stop offset=".6" stop-color="#3a1e0d"/><stop offset="1" stop-color="#1f0e06"/></radialGradient>
+    <clipPath id="tbc"><ellipse cx="240" cy="486" rx="232" ry="42"/></clipPath>
+    <clipPath id="wxc"><path d="M204 168c0-8 72-8 72 0v228c-6 9-66 9-72 0z"/></clipPath>
+    <path id="lf" d="M-6 0q6-4.6 12 0q-6 4.6-12 0z"/>
+    <path id="pt" d="M-5 1c-1-5 7-7 10-3c2 4-7 8-10 3z"/>
+  </defs>
+  <circle class="glow d3" cx="240" cy="138" r="236" fill="url(#hal)"/>
 
-    <section class="faq section-pad" id="faq" aria-labelledby="faq-heading"><div class="container faq-grid"><div><span class="eyebrow">BEFORE YOU STEP IN</span><h2 id="faq-heading">A few<br><em>honest answers.</em></h2><p>Find your footing before<br>you find your flame.</p><a class="text-link" href="https://www.instagram.com/deeksha.witch/" target="_blank" rel="noopener">Still have a question? <span aria-hidden="true">↗</span></a></div><div class="faq-list">
-      <details><summary>When do the live classes happen?<span class="plus" aria-hidden="true">+</span></summary><p>Three live sessions over Zoom: two full days of theory, then one practical day. Dates are announced once enrollment closes. The practical day is scheduled only after every student in the Initiation batch has received their kit. Please keep all three days available; the practical day may be later than the theory days.</p></details>
-      <details><summary>Is this for beginners or experienced practitioners?<span class="plus" aria-hidden="true">+</span></summary><p>Both. If you are new to spellwork, the theory days give you a clear foundation. If you already perform spells, you can deepen your understanding and refine your practice. The practical day brings everyone into the work together.</p></details>
-      <details><summary>Will the sessions be recorded?<span class="plus" aria-hidden="true">+</span></summary><p>I plan to record all three live sessions, unless a technical issue prevents it. Recordings are shared only with enrolled students who miss a class because of an emergency. Please plan to attend live, since a recording cannot be guaranteed.</p></details>
-      <details><summary>Can the kit ship outside India?<span class="plus" aria-hidden="true">+</span></summary><p>Yes. I ship the Candle Magick Kit within India and internationally. International shipping is available at a nominal extra cost. Your kit arrives before the practical day.</p></details>
-      <details><summary>Can I upgrade to another tier later?<span class="plus" aria-hidden="true">+</span></summary><p>Yes. You can upgrade from the Grimoire to the Course, or from the Course to the Initiation, by paying the difference, as long as kits are still available and live sessions haven’t closed. Write in to receive a private upgrade link.</p></details>
-      <details><summary>How many spells will I learn?<span class="plus" aria-hidden="true">+</span></summary><p>You’ll learn how to build and perform candle workings, rather than a fixed number of spells to copy. The framework can be applied to intentions including love, money, road opening, and cord cutting.</p></details>
-      <details><summary>What kinds of spells are not included?<span class="plus" aria-hidden="true">+</span></summary><p>Demonology-based spells are not taught or advocated in this workshop.</p></details>
-      <details><summary>Will I have guidance after the classes?<span class="plus" aria-hidden="true">+</span></summary><p>Yes. Each batch has a dedicated student group where you can connect and ask questions as you continue your practice. I also personally answer your questions after the live classes.</p></details>
-      <details><summary>What if I only want the PDF?<span class="plus" aria-hidden="true">+</span></summary><p>That’s exactly what The Grimoire tier is for: the full written grimoire as a PDF, with no live sessions or kit. Read at your own pace and return when you’re ready for the live work.</p></details>
-    </div></div></section>
-    <section class="closing"><div class="closing-orbit" aria-hidden="true"></div><div class="container"><span class="closing-star" aria-hidden="true">✧</span><span class="eyebrow">THE NEXT CHAPTER IS YOURS</span><h2>Your intention.<br><em>Your first flame.</em></h2><p>There is a place for you in the circle.</p><a class="button button-gold" href="#tiers">Choose your doorway <span aria-hidden="true">↗</span></a><span class="closing-signature">Deeksha</span></div></section>
+  <!-- the table: dark wood with its grain, a worn front edge -->
+  <ellipse cx="240" cy="493" rx="232" ry="42" fill="#120703"/>
+  <ellipse cx="240" cy="486" rx="232" ry="42" fill="url(#tb)"/>
+  <g clip-path="url(#tbc)" fill="none" stroke="#8a5a30" stroke-width="1" opacity=".22"><path d="M0 458q240-16 480 4M0 468q200-10 480 6M0 479q260-12 480 2M0 491q220-6 480 4M0 503q240-10 480 0M0 514q260-4 480 6M150 446q60 5 130-2M40 498q50 6 120-3M300 509q70-8 150 2"/></g>
+  <path d="M8 486a232 42 0 0 0 464 0" fill="none" stroke="#a97742" stroke-width="1.4" opacity=".4"/>
+  <ellipse class="d3" cx="240" cy="482" rx="214" ry="37" fill="url(#warm)" fill-opacity=".8"/>
+
+  <!-- the petition: handwritten, folded once, tucked under the bowl -->
+  <g class="paper d2">
+    <path d="M84 462L318 438L366 500L316.3 503.2L267.3 507.2L218 510.8L169.3 515.3L120 519L115.4 512.7L111.2 506.4L111.1 499.7L101.4 493.9L101.8 487.2L97.4 480.9L94.8 474.4L87 468.4z" fill="#0d0502" opacity=".5" transform="translate(5 6)"/>
+    <path d="M84 462L318 438L366 500L316.3 503.2L267.3 507.2L218 510.8L169.3 515.3L120 519L115.4 512.7L111.2 506.4L111.1 499.7L101.4 493.9L101.8 487.2L97.4 480.9L94.8 474.4L87 468.4z" fill="#e6d6bb"/>
+    <path d="M201 450l117-12 48 62-123 9.5z" fill="#6a4a26" opacity=".16"/>
+    <path d="M201 450l42 59.500" fill="none" stroke="#fff6e2" stroke-width="1.6" opacity=".7"/><path d="M202.500 450l42 59.500" fill="none" stroke="#9a7f58" stroke-width=".8"/>
+    <path d="M366 500l-17-3 6-15z" fill="#f6ecd8"/><path d="M349 497l6-15" fill="none" stroke="#9a7f58" stroke-width=".8"/>
+    <path d="M110.7 467.9Q111.6 466 114.7 467.5Q115 464.6 118.6 467Q119.3 464.7 122.6 466.6Q123.1 464.1 126.8 466.4Q127.4 464.1 130.7 465.9Q131.6 464 134.8 465.6Q135.6 463.6 138.7 465.1M111.2 475.6Q109.8 470.1 115.2 475.2Q116.1 473.2 119.2 474.8Q120 472.7 123.3 474.5Q123.6 471.6 127.3 474Q128 471.8 131.3 473.6Q132 471.4 135.4 473.3Q136 471 139.3 472.8Q139.8 470.3 143.3 472.3M115.5 482.6Q115.5 479.2 119.7 482.4Q120.1 479.7 123.6 481.7Q124.4 479.7 127.8 481.7Q128.7 479.6 131.9 481.3Q132.7 479.2 135.8 480.6Q134.3 475.2 140 480.5Q140.4 477.9 143.9 479.9M125.8 489.3Q126.1 486.5 129.9 489Q130.3 486.3 134 488.6Q133 483.7 138.1 488.3Q138.6 485.7 142.2 487.9Q142.5 485 146.3 487.6M153.3 486.9Q154 484.8 157.2 486.3Q155.6 480.7 161.4 486.2Q162.2 484.2 165.4 485.7M175 485.1Q175.7 482.9 178.8 484.4Q179.7 482.5 183.1 484.3Q183.8 482.2 187.2 484Q187.7 481.5 191.3 483.6M199.4 482.9Q199.9 480.5 203.4 482.4Q204.2 480.5 207.4 482Q208.1 479.8 211.5 481.7Q211.9 479.1 215.8 481.5Q216.4 479.4 219.8 481.1Q220.5 478.9 223.8 480.6M229 479.9Q229.5 477.6 233.3 479.9Q233.7 477.4 237.2 479.3Q237.7 476.9 241.5 479.1M251 478.3Q251 475.3 255.1 477.9Q255.2 475.1 259.2 477.6Q259.6 475.2 263 476.9M270.7 476.6Q271.1 474.2 274.7 476.1Q275.3 473.9 278.8 475.8Q279.3 473.4 282.8 475.3M292.5 474.5Q293.1 472.5 296.6 474.2Q297 471.8 300.6 473.7Q300.6 470.8 304.8 473.5Q305.1 471.1 308.7 473Q309 470.5 312.8 472.5Q313.2 470.2 317 472.4Q316.9 469.4 321 471.9Q321.3 469.4 325.2 471.6M126.3 496.7Q127.3 494.9 130.5 496.5Q131.2 494.3 134.6 496.1Q134.5 492.6 138.7 495.8Q139.6 493.9 142.8 495.5Q143.7 493.5 147 495.2M156.1 494.4Q156.5 491.7 160.1 493.8Q158.7 488.5 164.3 493.7Q164.6 490.9 168.4 493.3M174.7 492.5Q173.7 487.8 179.1 492.5Q179.5 489.9 183.1 492.1Q183.4 489.4 187 491.5Q187.6 489.1 191.3 491.3Q189.7 485.8 195.2 490.8M202.7 490.3Q201.3 485 207 490.1Q207.6 487.9 210.9 489.5Q211.5 487.2 215.2 489.4Q215.4 486.6 219.1 488.7M227.9 488.2Q227.9 485.2 232 488Q232.7 485.9 236.1 487.5Q236.8 485.4 240.2 487.2Q240.3 484.3 244.1 486.5Q244.6 484.2 248.4 486.4M254.3 485.9Q254.8 483.5 258.5 485.6Q258.6 482.7 262.4 485.1Q260.2 479 266.7 484.9M273.2 484Q271.3 478.4 277.6 484.1Q277.9 481.5 281.7 483.6Q282 481.1 285.6 483.1Q286.3 481.1 289.9 482.9Q290.3 480.6 294 482.6Q294.5 480.4 298.1 482.2Q298.1 479.3 302.1 481.8M133.7 503.8Q134.1 501.1 138 503.6Q138.2 500.7 142 503.1Q141.4 498.9 146 502.7Q147 500.9 150.3 502.6Q150.8 500 154.5 502.3M161 501.7Q161.2 498.7 165 501Q165.9 499.2 169.1 500.7Q169.6 498.1 173.5 500.7M182.7 499.8Q183.1 497.2 186.8 499.3Q187.7 497.5 191 499.1Q191.3 496.3 195 498.6M203.5 497.9Q203.8 495.2 207.8 497.8Q206.1 492.1 211.9 497.4Q212.7 495.4 216.1 497.1Q216.4 494.4 220.2 496.7M228.8 495.9Q229.4 493.6 232.9 495.6Q233.1 492.7 237.1 495.2Q237.3 492.5 241.3 495M247 494.6Q245.7 489.7 251.2 494.3Q251.4 491.5 255.1 493.7Q255.6 491.3 259.2 493.2Q260.1 491.4 263.4 493.1Q261.4 487.2 267.5 492.7Q266.7 488.4 271.6 492.3Q272.1 489.9 276 492.2M281.8 491.7Q282.3 489.4 285.7 491.1Q286.4 489.1 290.1 491.1Q290 487.9 294 490.4Q294.8 488.5 298.2 490.1Q299 488.2 302.3 489.8Q301.9 486.2 306.5 489.5Q306.9 487.1 310.5 489M318.5 488.5Q319.1 486.4 322.7 488.3Q322.7 485.4 326.6 487.7Q324.8 482.3 330.8 487.3Q331.6 485.5 335 487.1M139.9 510.8Q140.3 508.2 144 510.3Q144.8 508.2 148.2 510.1Q148.7 507.5 152.3 509.7Q153 507.4 156.6 509.5Q157.2 507.2 160.8 509.3Q161.1 506.5 164.9 509Q165.3 506.3 169.1 508.7M178.5 507.6Q179.5 505.8 182.7 507.3Q183.6 505.4 187 507.1Q187.9 505.2 191.2 506.9Q191.4 504 195.3 506.4Q195.9 504.1 199.3 505.9Q200.1 504 203.6 505.8M212.3 505Q211 500.1 216.4 504.6Q216.8 502.1 220.7 504.6Q221.2 502.1 224.9 504.2" fill="none" stroke="#4a1712" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+    <path class="d3" d="M84 462L318 438L366 500L316.3 503.2L267.3 507.2L218 510.8L169.3 515.3L120 519L115.4 512.7L111.2 506.4L111.1 499.7L101.4 493.9L101.8 487.2L97.4 480.9L94.8 474.4L87 468.4z" fill="#ffe7a8" fill-opacity=".2"/>
+  </g>
+
+  <!-- shadows: soft all round by day, thrown outward once the candle is lit -->
+  <ellipse cx="242" cy="481" rx="116" ry="15" fill="#0a0402" opacity=".6"/>
+  <ellipse class="d3" cx="240" cy="489" rx="132" ry="17" fill="#0a0402" fill-opacity=".45"/>
+
+  <!-- the brass bowl, upturned -->
+  <path d="M136 474c4-50 44-78 104-78s100 28 104 78c-30 14-178 14-208 0z" fill="url(#br)"/>
+  <path d="M136 474c4-50 44-78 104-78s100 28 104 78c-30 14-178 14-208 0z" fill="url(#brd)"/>
+  <g fill="none"><path d="M142 452c30 13 166 13 196 0M157 430c28 10 138 10 166 0" stroke="#4a2c10" stroke-width="1.3" opacity=".65"/><path d="M142 454c30 13 166 13 196 0M157 432c28 10 138 10 166 0" stroke="#f6dfa6" stroke-width="1" opacity=".3"/></g>
+  <ellipse cx="204" cy="432" rx="16" ry="30" fill="url(#spec)" transform="rotate(14 204 432)"/>
+  <path d="M135 473c30 15 180 15 210 0l1 8c-30 15-182 15-212 0z" fill="url(#br)"/>
+  <path d="M134 481c30 15 182 15 212 0" fill="none" stroke="#2a1606" stroke-width="2" opacity=".7"/>
+  <path d="M135.500 473.500c30 15 179 15 209 0" fill="none" stroke="#fbe7b4" stroke-width="1.2" opacity=".65"/>
+  <path class="d3" d="M136 474c4-50 44-78 104-78s100 28 104 78c-30 14-178 14-208 0z" fill="url(#brd)"/>
+  <ellipse class="d3" cx="240" cy="414" rx="96" ry="26" fill="url(#warm)"/>
+  <ellipse class="d3" cx="240" cy="424" rx="15" ry="26" fill="#c8323f" fill-opacity=".16"/>
+  <ellipse cx="240" cy="398" rx="61" ry="10.500" fill="#c79a52"/>
+  <ellipse cx="240" cy="398" rx="61" ry="10.500" fill="none" stroke="#fbe7b4" stroke-width="1" opacity=".5"/>
+  <ellipse cx="240" cy="398.500" rx="53" ry="8" fill="#3a210b"/>
+
+  <!-- the candle -->
+  <path d="M204 168c0-8 72-8 72 0v228c-6 9-66 9-72 0z" fill="url(#wx)"/>
+  <ellipse cx="240" cy="168" rx="36" ry="8" fill="#d4505d"/>
+  <ellipse cx="240" cy="169" rx="27" ry="5.200" fill="#8c1527"/>
+  <ellipse cx="236" cy="170" rx="13" ry="2.400" fill="#b3283b" opacity=".8"/>
+  <path d="M240 169c1-8-2-12 1-22" fill="none" stroke="#1a0c06" stroke-width="3.2" stroke-linecap="round"/>
+  <g class="carve d2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#f0a3a8" stroke-width="3.4" opacity=".5" transform="translate(1.300 1.500)"><circle cx="240" cy="202" r="10"/><path d="M240 212v20M231 223h18M226 243l28 24M254 243l-28 24"/></g>
+    <g stroke="#3b0510" stroke-width="3.400"><circle cx="240" cy="202" r="10"/><path d="M240 212v20M231 223h18M226 243l28 24M254 243l-28 24"/></g>
+  </g>
+  <!-- dried petals, leaves and seeds pressed into the oil -->
+  <g class="herbs d2" clip-path="url(#wxc)"><ellipse rx="2" ry="1.4" fill="#efd9a8" transform="translate(226.9 291)scale(0.9 1)rotate(-31)"/><ellipse rx="2" ry="1.4" fill="#8a5a24" transform="translate(264.4 296.9)scale(0.7 1)rotate(28)"/><use href="#pt" fill="#5a0f1f" transform="translate(245.2 303.3)rotate(37)scale(0.9)"/><ellipse rx="2" ry="1.4" fill="#8a5a24" transform="translate(261.1 317.7)scale(0.8 1)rotate(-69)"/><use href="#pt" fill="#7a1a2c" transform="translate(211.4 319.4)scale(0.6 1)rotate(-60)scale(1.3)"/><ellipse rx="2" ry="1.4" fill="#8a5a24" transform="translate(219 321.5)scale(0.8 1)rotate(78)"/><use href="#pt" fill="#7a1a2c" transform="translate(266.4 321.9)scale(0.7 1)rotate(-59)scale(0.8)"/><use href="#lf" fill="#7d7a3a" transform="translate(259.3 324.7)scale(0.8 1)rotate(-57)scale(0.7)"/><use href="#pt" fill="#7a1a2c" transform="translate(227.3 325)scale(0.9 1)rotate(36)scale(1.1)"/><ellipse rx="2" ry="1.4" fill="#efd9a8" transform="translate(250.3 325.5)rotate(79)"/><ellipse rx="2" ry="1.4" fill="#dcab6b" transform="translate(211.1 326.6)scale(0.6 1)rotate(-6)"/><use href="#lf" fill="#7d7a3a" transform="translate(234.3 327.4)rotate(-23)scale(1.2)"/><use href="#pt" fill="#3f0a16" transform="translate(220.4 329.9)scale(0.8 1)rotate(72)scale(0.9)"/><use href="#lf" fill="#7d7a3a" transform="translate(222.2 332.3)scale(0.9 1)rotate(24)scale(1.2)"/><use href="#pt" fill="#7a1a2c" transform="translate(227.8 334.1)scale(0.9 1)rotate(-48)scale(1.1)"/><use href="#lf" fill="#7d7a3a" transform="translate(248.3 339.4)rotate(44)scale(0.9)"/><use href="#pt" fill="#3f0a16" transform="translate(268.6 341.8)scale(0.6 1)rotate(-46)scale(0.9)"/><ellipse rx="2" ry="1.4" fill="#dcab6b" transform="translate(243.4 343.5)rotate(-77)"/><use href="#pt" fill="#5a0f1f" transform="translate(215.5 343.7)scale(0.7 1)rotate(32)scale(1.3)"/><ellipse rx="2" ry="1.4" fill="#efd9a8" transform="translate(272.3 344.1)scale(0.4 1)rotate(46)"/><use href="#pt" fill="#4a0c1a" transform="translate(274.4 344.3)scale(0.3 1)rotate(-66)scale(1.2)"/><use href="#pt" fill="#4a0c1a" transform="translate(218 346.2)scale(0.8 1)rotate(-37)scale(1.3)"/><use href="#lf" fill="#55602a" transform="translate(221.9 348.1)scale(0.9 1)rotate(-68)scale(1.2)"/><use href="#pt" fill="#4a0c1a" transform="translate(263.8 348.9)scale(0.7 1)rotate(-35)scale(0.9)"/><use href="#pt" fill="#6e1226" transform="translate(223.3 350.1)scale(0.9 1)rotate(-21)scale(1.1)"/><use href="#lf" fill="#6b7b3a" transform="translate(226.3 350.2)scale(0.9 1)rotate(-43)scale(1.1)"/><use href="#pt" fill="#4a0c1a" transform="translate(205.9 350.5)scale(0.3 1)rotate(79)scale(1.2)"/><ellipse rx="2" ry="1.4" fill="#c98a3c" transform="translate(241.9 351.1)rotate(59)"/><use href="#lf" fill="#55602a" transform="translate(218.8 353.9)scale(0.8 1)rotate(-47)scale(1)"/><ellipse rx="2" ry="1.4" fill="#dcab6b" transform="translate(254.2 354.5)scale(0.9 1)rotate(-33)"/><use href="#pt" fill="#6e1226" transform="translate(232.9 354.5)rotate(-16)scale(1.1)"/><ellipse rx="2" ry="1.4" fill="#dcab6b" transform="translate(245.4 356.7)rotate(-17)"/><use href="#lf" fill="#3e4a22" transform="translate(227.7 357.1)scale(0.9 1)rotate(-68)scale(1)"/><ellipse rx="2" ry="1.4" fill="#dcab6b" transform="translate(273.9 359.1)scale(0.3 1)rotate(46)"/><use href="#pt" fill="#5a0f1f" transform="translate(245 360.4)rotate(-50)scale(1.1)"/><use href="#lf" fill="#55602a" transform="translate(248.8 360.7)rotate(61)scale(0.8)"/><use href="#lf" fill="#3e4a22" transform="translate(237.6 360.7)rotate(15)scale(0.8)"/><use href="#lf" fill="#55602a" transform="translate(242 361.2)rotate(-76)scale(1.1)"/><ellipse rx="2" ry="1.4" fill="#c98a3c" transform="translate(255.1 362.9)scale(0.9 1)rotate(-28)"/><use href="#pt" fill="#4a0c1a" transform="translate(273 363.1)scale(0.4 1)rotate(75)scale(0.9)"/><use href="#pt" fill="#7a1a2c" transform="translate(212.8 363.5)scale(0.7 1)rotate(16)scale(0.9)"/><ellipse rx="2" ry="1.4" fill="#8a5a24" transform="translate(212.5 363.7)scale(0.6 1)rotate(-36)"/><use href="#lf" fill="#6b7b3a" transform="translate(206.2 363.7)scale(0.3 1)rotate(37)scale(1)"/><use href="#pt" fill="#7a1a2c" transform="translate(255.1 363.8)scale(0.9 1)rotate(71)scale(0.9)"/><use href="#lf" fill="#6b7b3a" transform="translate(244 363.9)rotate(7)scale(0.8)"/><use href="#pt" fill="#7a1a2c" transform="translate(224.9 364.5)scale(0.9 1)rotate(19)scale(1.2)"/><use href="#pt" fill="#6e1226" transform="translate(254.4 365.2)scale(0.9 1)rotate(-24)scale(0.8)"/><use href="#pt" fill="#5a0f1f" transform="translate(217.9 366.9)scale(0.8 1)rotate(63)scale(1.2)"/><ellipse rx="2" ry="1.4" fill="#c98a3c" transform="translate(261.4 367.3)scale(0.8 1)rotate(51)"/><use href="#pt" fill="#6e1226" transform="translate(269.1 368.3)scale(0.6 1)rotate(-16)scale(1.3)"/><use href="#pt" fill="#6e1226" transform="translate(209.2 368.3)scale(0.5 1)rotate(43)scale(1)"/><use href="#lf" fill="#7d7a3a" transform="translate(253.6 368.5)scale(0.9 1)rotate(15)scale(0.8)"/><use href="#pt" fill="#6e1226" transform="translate(208.1 368.7)scale(0.5 1)rotate(75)scale(0.9)"/><use href="#pt" fill="#6e1226" transform="translate(255.7 371.6)scale(0.9 1)rotate(-53)scale(1.2)"/><use href="#lf" fill="#6b7b3a" transform="translate(245.9 372.7)rotate(63)scale(0.8)"/><use href="#pt" fill="#6e1226" transform="translate(226.6 374)scale(0.9 1)rotate(-46)scale(1.3)"/><ellipse rx="2" ry="1.4" fill="#8a5a24" transform="translate(237 374.4)rotate(59)"/><use href="#lf" fill="#3e4a22" transform="translate(207 376.1)scale(0.4 1)rotate(-46)scale(0.9)"/><use href="#pt" fill="#3f0a16" transform="translate(246.2 377)rotate(-38)scale(1.1)"/><ellipse rx="2" ry="1.4" fill="#efd9a8" transform="translate(238.5 377.6)rotate(-51)"/><ellipse rx="2" ry="1.4" fill="#dcab6b" transform="translate(236.2 378.8)rotate(49)"/><ellipse rx="2" ry="1.4" fill="#c98a3c" transform="translate(259.5 380.3)scale(0.8 1)rotate(50)"/><use href="#pt" fill="#3f0a16" transform="translate(234.3 381.2)rotate(41)scale(1.1)"/><use href="#pt" fill="#4a0c1a" transform="translate(267.4 381.3)scale(0.6 1)rotate(-13)scale(0.9)"/><ellipse rx="2" ry="1.4" fill="#8a5a24" transform="translate(215.9 381.7)scale(0.7 1)rotate(-57)"/><ellipse rx="2" ry="1.4" fill="#8a5a24" transform="translate(211 382.3)scale(0.6 1)rotate(-51)"/><ellipse rx="2" ry="1.4" fill="#8a5a24" transform="translate(244.3 383.1)rotate(42)"/><use href="#pt" fill="#3f0a16" transform="translate(251.7 384.2)scale(0.9 1)rotate(79)scale(0.9)"/><use href="#lf" fill="#6b7b3a" transform="translate(238.5 384.8)rotate(31)scale(1.2)"/><use href="#lf" fill="#3e4a22" transform="translate(238.5 385.5)rotate(71)scale(1.2)"/><use href="#pt" fill="#6e1226" transform="translate(228.5 386)scale(0.9 1)rotate(-67)scale(1)"/><ellipse rx="2" ry="1.4" fill="#dcab6b" transform="translate(247.7 386)rotate(57)"/><use href="#lf" fill="#55602a" transform="translate(256.3 386.4)scale(0.9 1)rotate(4)scale(1.2)"/><ellipse rx="2" ry="1.4" fill="#efd9a8" transform="translate(211.6 387.1)scale(0.6 1)rotate(-70)"/><use href="#lf" fill="#55602a" transform="translate(271.8 388.1)scale(0.5 1)rotate(16)scale(1.2)"/><use href="#pt" fill="#5a0f1f" transform="translate(261.6 388.8)scale(0.8 1)rotate(76)scale(1)"/><use href="#lf" fill="#6b7b3a" transform="translate(212.2 389.2)scale(0.6 1)rotate(60)scale(1.1)"/><ellipse rx="2" ry="1.4" fill="#c98a3c" transform="translate(250.7 390.1)rotate(26)"/><use href="#lf" fill="#7d7a3a" transform="translate(213.5 392.3)scale(0.7 1)rotate(-70)scale(1.1)"/><ellipse rx="2" ry="1.4" fill="#8a5a24" transform="translate(223.2 392.6)scale(0.9 1)rotate(31)"/><use href="#lf" fill="#55602a" transform="translate(231.7 393.7)rotate(-56)scale(1)"/><use href="#pt" fill="#3f0a16" transform="translate(235.8 394.3)rotate(48)scale(1.2)"/><ellipse rx="2" ry="1.4" fill="#dcab6b" transform="translate(222.4 394.7)scale(0.9 1)rotate(-51)"/><use href="#pt" fill="#4a0c1a" transform="translate(265.4 395.4)scale(0.7 1)rotate(-35)scale(1.2)"/></g>
+  <g class="sheen d2"><path d="M217 180c-2.500 64-2.500 136 0 202c3-66 3-138 0-202z" fill="url(#sh)"/><path d="M225 196c-1 50-1 110 0 170" fill="none" stroke="#ffe9dc" stroke-width="5" stroke-linecap="round" opacity=".1"/><path d="M262 300c1 26 1 52 0 80" fill="none" stroke="#ffd9c4" stroke-width="2" stroke-linecap="round" opacity=".22"/></g>
+
+  <!-- day one's tools: a dish of herbs and a bottle of oil -->
+  <g class="pile">
+    <ellipse cx="84" cy="492" rx="60" ry="9" fill="#0a0402" opacity=".55"/>
+    <ellipse class="d3" cx="70" cy="494" rx="62" ry="9" fill="#0a0402" fill-opacity=".4"/>
+    <path d="M30 472c4 20 104 20 108 0c-2 16-22 22-54 22s-52-6-54-22z" fill="#6a381f"/><path d="M30 472c4 20 104 20 108 0" fill="none" stroke="#2a1307" stroke-width="1.5" opacity=".6"/>
+    <ellipse cx="84" cy="472" rx="54" ry="9" fill="#3a1c0b"/>
+    <g stroke="#2a0f08" stroke-width=".6"><ellipse rx="2.6" ry="1.8" fill="#efd9a8" transform="translate(89.4 455.3)rotate(6)"/><use href="#lf" fill="#55602a" transform="translate(100.4 459.3)rotate(-55)scale(1.6)"/><use href="#lf" fill="#3e4a22" transform="translate(99.9 459.4)rotate(68)scale(1.1)"/><ellipse rx="2.6" ry="1.8" fill="#c98a3c" transform="translate(105.8 460.2)rotate(-38)"/><use href="#lf" fill="#7d7a3a" transform="translate(110 460.8)rotate(-75)scale(1.6)"/><ellipse rx="2.6" ry="1.8" fill="#c98a3c" transform="translate(73.5 461.3)rotate(27)"/><ellipse rx="2.6" ry="1.8" fill="#8a5a24" transform="translate(97.7 461.8)rotate(11)"/><ellipse rx="2.6" ry="1.8" fill="#8a5a24" transform="translate(105.4 462.7)rotate(65)"/><use href="#lf" fill="#55602a" transform="translate(116.8 463.7)rotate(-60)scale(1.4)"/><use href="#pt" fill="#3f0a16" transform="translate(103.4 463.8)rotate(-60)scale(1.6)"/><use href="#pt" fill="#4a0c1a" transform="translate(92.8 463.8)rotate(39)scale(1.3)"/><use href="#pt" fill="#6e1226" transform="translate(75.9 464.4)rotate(24)scale(1.4)"/><use href="#lf" fill="#3e4a22" transform="translate(80.9 464.6)rotate(-72)scale(1.3)"/><use href="#pt" fill="#5a0f1f" transform="translate(80.2 464.8)rotate(-63)scale(1.3)"/><ellipse rx="2.6" ry="1.8" fill="#efd9a8" transform="translate(59.6 465.2)rotate(36)"/><use href="#pt" fill="#4a0c1a" transform="translate(87.8 465.2)rotate(55)scale(1.6)"/><use href="#pt" fill="#6e1226" transform="translate(69.6 465.4)rotate(8)scale(1.3)"/><use href="#pt" fill="#6e1226" transform="translate(90.4 466.7)rotate(13)scale(1.6)"/><use href="#lf" fill="#3e4a22" transform="translate(63.6 467.5)rotate(31)scale(1.4)"/><use href="#lf" fill="#3e4a22" transform="translate(116 468.2)rotate(17)scale(1.5)"/><use href="#lf" fill="#55602a" transform="translate(92.1 469)rotate(29)scale(1.3)"/><use href="#lf" fill="#7d7a3a" transform="translate(64.4 469.8)rotate(-59)scale(1.1)"/><use href="#lf" fill="#3e4a22" transform="translate(118 470)rotate(40)scale(1.3)"/><ellipse rx="2.6" ry="1.8" fill="#8a5a24" transform="translate(118.7 470.1)rotate(-30)"/><ellipse rx="2.6" ry="1.8" fill="#8a5a24" transform="translate(68.7 470.6)rotate(-15)"/><ellipse rx="2.6" ry="1.8" fill="#8a5a24" transform="translate(81.1 470.9)rotate(24)"/><ellipse rx="2.6" ry="1.8" fill="#8a5a24" transform="translate(47.6 471.2)rotate(-68)"/><use href="#lf" fill="#3e4a22" transform="translate(65.2 471.4)rotate(-51)scale(1.4)"/><use href="#pt" fill="#6e1226" transform="translate(96.6 471.6)rotate(1)scale(1.3)"/><use href="#pt" fill="#6e1226" transform="translate(115.6 471.7)rotate(23)scale(1.3)"/><use href="#lf" fill="#3e4a22" transform="translate(56.5 471.8)rotate(31)scale(1.4)"/><use href="#lf" fill="#6b7b3a" transform="translate(65.7 471.9)rotate(-4)scale(1.5)"/><use href="#lf" fill="#3e4a22" transform="translate(78.5 471.9)rotate(79)scale(1.6)"/><use href="#pt" fill="#5a0f1f" transform="translate(90.4 471.9)rotate(-73)scale(1.6)"/><use href="#lf" fill="#55602a" transform="translate(118.4 472.9)rotate(-61)scale(1.1)"/><ellipse rx="2.6" ry="1.8" fill="#8a5a24" transform="translate(73.3 473.6)rotate(-80)"/><use href="#pt" fill="#4a0c1a" transform="translate(92.7 473.9)rotate(-35)scale(1.5)"/><ellipse rx="2.6" ry="1.8" fill="#efd9a8" transform="translate(104.1 474.6)rotate(-68)"/><use href="#pt" fill="#5a0f1f" transform="translate(79.4 474.8)rotate(-2)scale(1.7)"/><use href="#lf" fill="#7d7a3a" transform="translate(90.7 474.8)rotate(-18)scale(1.6)"/><use href="#pt" fill="#4a0c1a" transform="translate(121.2 475)rotate(-43)scale(1.2)"/><ellipse rx="2.6" ry="1.8" fill="#dcab6b" transform="translate(62.5 475.1)rotate(-2)"/><use href="#pt" fill="#3f0a16" transform="translate(94.9 475.1)rotate(8)scale(1.3)"/><use href="#pt" fill="#6e1226" transform="translate(114.6 475.3)rotate(-4)scale(1.1)"/><use href="#lf" fill="#7d7a3a" transform="translate(108 475.9)rotate(-77)scale(1.6)"/><use href="#pt" fill="#6e1226" transform="translate(62.8 476.1)rotate(-57)scale(1.1)"/><use href="#pt" fill="#7a1a2c" transform="translate(46.8 476.2)rotate(-68)scale(1.3)"/><use href="#pt" fill="#4a0c1a" transform="translate(94.9 476.2)rotate(-47)scale(1.6)"/><use href="#lf" fill="#6b7b3a" transform="translate(128 476.3)rotate(50)scale(1.4)"/><use href="#lf" fill="#7d7a3a" transform="translate(128 476.3)rotate(-65)scale(1.1)"/><use href="#lf" fill="#6b7b3a" transform="translate(100.4 476.4)rotate(-60)scale(1)"/><use href="#lf" fill="#55602a" transform="translate(114.2 476.4)rotate(-20)scale(1.4)"/><use href="#lf" fill="#3e4a22" transform="translate(73.3 476.5)rotate(-38)scale(1.3)"/><use href="#pt" fill="#6e1226" transform="translate(71.1 476.9)rotate(69)scale(1.5)"/></g>
+    <path d="M30 472c4 12 104 12 108 0" fill="none" stroke="#a5673c" stroke-width="1.6" opacity=".8"/>
+    <path class="d3" d="M96 478c16-1 34-3 42-7" fill="none" stroke="#ffcf85" stroke-width="2" stroke-linecap="round" stroke-opacity=".7"/>
+  </g>
+  <g class="bottle" transform="translate(372 372)">
+    <ellipse cx="32" cy="115" rx="38" ry="7" fill="#0a0402" opacity=".55"/>
+    <ellipse class="d3" cx="50" cy="117" rx="44" ry="7" fill="#0a0402" fill-opacity=".45"/>
+    <path d="M8 46c0-10 13-9 15-20h18c2 11 15 10 15 20v60c0 5-4 8-8 8H16c-4 0-8-3-8-8z" fill="url(#gl)"/>
+    <path d="M11 56h42v50c0 3-3 5-6 5H17c-3 0-6-2-6-5z" fill="#4a1c04" opacity=".5"/>
+    <path d="M32 28v70" stroke="#ffe2b0" stroke-width="2.400" opacity=".2"/>
+    <path d="M11 56q21 4 42 0" fill="none" stroke="#f3bd78" stroke-width="1.200" opacity=".6"/>
+    <path d="M14 47c-1 20-1 40 0 58c3-18 3-38 0-58z" fill="#ffe2b0" opacity=".6"/><path d="M51 50v52" stroke="#ffe2b0" stroke-width="1.200" opacity=".22"/>
+    <path d="M26 30c-2 6-10 8-13 13" fill="none" stroke="#ffe2b0" stroke-width="1.600" stroke-linecap="round" opacity=".45"/>
+    <path d="M8 62q24 7 48 0v28q-24 7-48 0z" fill="url(#paper-round)"/><path d="M8 65q24 7 48 0M8 87q24 7 48 0" fill="none" stroke="#6e0d25" stroke-width="1" opacity=".85"/><path d="M19 77c4 0 5 3 8 1.500s5 1 8 .500 5 1 9-1M23 84.500c3 0 5 2 8 1s6 .500 10-1" fill="none" stroke="#4a1712" stroke-width="1.300" stroke-linecap="round"/>
+    <path d="M19 13h26v15H19z" fill="url(#br)"/><path d="M19 18h26M19 24h26" stroke="#3f250d" stroke-width="1" opacity=".6"/><path d="M19 13.500h26" stroke="#fbe7b4" stroke-width="1" opacity=".6"/>
+    <path d="M24 13v-20c0-11 16-11 16 0v20z" fill="#1c1210"/><path d="M28-8c0-5 3-7 5-7M28-4v12" fill="none" stroke="#7a6a62" stroke-width="1.800" stroke-linecap="round" opacity=".7"/><path d="M24 6h16M24 10h16" stroke="#000" opacity=".5"/>
+    <path class="d3" d="M9 48c-1 18-1 40 0 58M22 30c-3 8-11 8-13 16M24-6v18" fill="none" stroke="#ffc878" stroke-width="2" stroke-linecap="round" stroke-opacity=".75"/>
+  </g>
+
+  <!-- day three: the wax runs from the lip and pools on the brass, and the flame -->
+  <g class="drip d3">
+    <path d="M204 167c12 8 60 8 72 0l0 6c-12 8-60 8-72 0z" fill="#c63e4e"/>
+    <path d="M205 171c5 3 10 4 14 4c0 16-3 26-3 42c0 12 3 20 1 27c-2 7-10 6-11-1c-1-9 2-16 1-28c-1-14-3-26-3-44z" fill="#b3283b"/>
+    <path d="M209 176c0 16 2 28 1 40c0 9-1 16 0 25" fill="none" stroke="#f1949c" stroke-width="1.600" stroke-linecap="round" opacity=".65"/>
+    <path d="M247 176c3 0 6 0 9-1c1 9-1 13 0 20c1 6-1 10-4 10c-4 0-5-5-5-10c1-7-1-12 0-19z" fill="#b3283b"/>
+    <path d="M250 179c0 8 1 13 0 20" fill="none" stroke="#f1949c" stroke-width="1.300" stroke-linecap="round" opacity=".6"/>
+    <path d="M265 174c4-1 8-2 11-5c2 18 0 34 1 54c1 40 2 96 1 168c8 0 16 3 17 7c1 5-9 8-20 7c-9-1-13-5-9-10c2-2 4-3 5-4c1-60 0-110-2-150c-1-24-4-46-4-67z" fill="#b3283b"/>
+    <path d="M270 178c1 30 3 60 4 100c1 40 1 80 0 112" fill="none" stroke="#f1949c" stroke-width="1.500" stroke-linecap="round" opacity=".55"/>
+    <path d="M270 400c4-2 12-1 18 1" fill="none" stroke="#f1949c" stroke-width="1.300" stroke-linecap="round" opacity=".55"/>
+  </g>
+  <g class="fire d3">
+    <g class="flick"><path d="M240 46c5 28 24 46 24 74 0 18-11 30-24 30s-24-12-24-30c0-28 19-46 24-74z" fill="url(#fl)"/><path d="M240 104c3 11 10 17 10 28 0 9-5 14-10 14s-10-5-10-14c0-11 7-17 10-28z" fill="#fffdf2"/></g>
+  </g>
+  <circle class="d3" cx="241" cy="147" r="2.200" fill="#ffb14a"/>
+</svg>
+
+          </div>
+          <ol class="day-list">
+            <li class="day" data-day="1">
+              <p class="day-name">Day one, theory</p>
+              <h3>The foundations</h3>
+              <p>The five elements, candle colours, herbal correspondences and oils. You learn which tools to choose, when, and why.</p>
+            </li>
+            <li class="day" data-day="2">
+              <p class="day-name">Day two, theory</p>
+              <h3>Building the working</h3>
+              <p>Lunar timing, planetary days, anointing, dressing, petition writing and ritual structure, from opening to closing.</p>
+            </li>
+            <li class="day" data-day="3">
+              <p class="day-name">Day three, practical</p>
+              <h3>Your guided working</h3>
+              <p id="steps-intro">I guide you as you cleanse, dress and light your candle. You learn to read your flame, close the working and observe what follows. These are the eleven steps, in order.</p>
+            </li>
+          </ol>
+        </div>
+        <ol class="steps" aria-labelledby="steps-intro">
+          <li>Gather all your tools</li><li>Prepare the space</li><li>Cleanse yourself and your tools</li><li>Protect yourself and the space</li><li>Open your circle</li><li>Prepare your candle</li><li>Light the candle</li><li>Speak your incantation</li><li>Observe</li><li>Close the work</li><li>Cleanse and ground yourself</li>
+        </ol>
+      </div>
+      <div class="wrap days-foot">
+        <p>Dates are announced after enrollment closes. The practical day is scheduled only once every Initiation student has received their kit. If the dates do not suit you, you can move to the next batch once, as long as you tell me at least one week before day one.</p>
+        <a class="btn btn-clay" href="https://rzp.io/rzp/WhAdvJ9" target="_blank" rel="noopener" data-tier="tier_3_initiation" data-loc="after_days">Book the Initiation <span class="btn-price">₹12,999</span></a>
+      </div>
+    </section>
+
+    <section class="grimoire" id="grimoire" aria-labelledby="grimoire-heading">
+      <div class="wrap">
+        <div class="grimoire-head">
+          <h2 id="grimoire-heading">Open the Grimoire.</h2>
+          <p>It comes with all three options. This is what is written inside.</p>
+        </div>
+        <div class="book">
+          <div class="page">
+            <h3>Part one, the working</h3>
+            <ul>
+              <li>The five elements</li>
+              <li>Choosing the candle, its wax and its colour</li>
+              <li>Candle shapes, from skull and couple to key and owl</li>
+              <li>Cleansing, charging and carving</li>
+              <li>Anointing, and an oil for each intention</li>
+              <li>Dressing the candle with herbs</li>
+              <li>Writing a petition, with real examples</li>
+              <li>Planetary symbols and the runes</li>
+              <li>Days, planets and moon phases</li>
+              <li>Reading the flame</li>
+            </ul>
+          </div>
+          <div class="page">
+            <ul>
+              <li>Your altar and fire safety</li>
+              <li>The candle ritual in eleven steps</li>
+              <li>After the work, and how to dispose of what remains</li>
+              <li>Openings, affirmations and closings</li>
+              <li>Spell structures for money, love, protection, cleansing, courage, success and cord cutting</li>
+              <li>When a spell does not move</li>
+            </ul>
+            <h3>Part two, calling in and calling out</h3>
+            <ul>
+              <li>Invocation and evocation</li>
+              <li>The beings of the elements</li>
+            </ul>
+          </div>
+        </div>
+        <div class="book-foot">
+          <p>Want to read on your own first? The PDF is available by itself, and you can upgrade to the live sessions later by paying the difference.</p>
+          <a class="btn btn-wine" href="https://rzp.io/rzp/L8DKdmy" target="_blank" rel="noopener" data-tier="tier_1_grimoire" data-loc="grimoire_section">Get the Grimoire <span class="btn-price">₹3,499</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="teacher" id="deeksha" aria-labelledby="teacher-heading">
+      <div class="wrap teacher-grid">
+        <h2 id="teacher-heading">I’m Deeksha. I teach what I have cast myself.</h2>
+        <figure class="portrait">
+          <img src="assets/portrait.webp" width="349" height="621" alt="Deeksha Guglani in a wide black hat and round glasses" loading="lazy" decoding="async">
+          <button class="portrait-play" type="button" data-video><span class="play" aria-hidden="true"></span>Watch my introduction</button>
+        </figure>
+        <div class="teacher-copy">
+          <blockquote>I know what it feels like to stand at the doorway of magick and not know where to begin.</blockquote>
+          <p>Before I taught this work, I lived it. The spells in this grimoire are workings I have cast in my own life, and the correspondences are ones I have tested in my own practice.</p>
+          <p>I work daily with Shiva, Shakti, Hekate, Isis and Circe. I founded The Moon Goddess, now Deeksha.witch, and Trigandha from my own altar room. For me the craft is a discipline, and that is how I teach it. This workshop is what I would have wanted when I started.</p>
+          <p class="sign">Deeksha Guglani<span>Witch, priestess, apothecary</span></p>
+          <a class="link-quiet" href="https://www.instagram.com/deeksha.witch/" target="_blank" rel="noopener">@deeksha.witch on Instagram</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews" id="reviews" aria-labelledby="reviews-heading">
+      <div class="wrap">
+        <div class="reviews-head">
+          <h2 id="reviews-heading">What past students wrote to me.</h2>
+          <p>Lines from their own messages, spelling and all. Open any one to read the whole thing.</p>
+        </div>
+        <ul class="voices">
+          <li class="voice voice-big">
+            <blockquote>I didn’t even know I was capable of this</blockquote>
+            <button type="button" data-review="6">Read the message</button>
+          </li>
+          <li class="voice voice-photo">
+            <button type="button" data-review="1" aria-label="Open the student's candle and her message"><img src="assets/student-candle.webp" width="530" height="262" alt="A student's red candle burning on a handwritten petition with rose petals" loading="lazy" decoding="async"></button>
+            <div>
+              <blockquote>Incredible Flame I feel the power in me</blockquote>
+              <button type="button" data-review="1">See the candle</button>
+            </div>
+          </li>
+          <li class="voice">
+            <blockquote>I can’t wait to cast spells once again with the new learnings... i feel even more confident now!</blockquote>
+            <button type="button" data-review="2">Read the message</button>
+          </li>
+          <li class="voice">
+            <blockquote>They made everything so much easier to understand and gave me the confidence to explore candle work</blockquote>
+            <button type="button" data-review="4">Read the message</button>
+          </li>
+          <li class="voice">
+            <blockquote>The candle magic course was really insightful and easy to understand. I learned so much and loved the whole experience</blockquote>
+            <button type="button" data-review="7">Read the message</button>
+          </li>
+        </ul>
+        <a class="btn btn-clay" href="https://rzp.io/rzp/WhAdvJ9" target="_blank" rel="noopener" data-tier="tier_3_initiation" data-loc="after_reviews">Join them. Book the Initiation</a>
+      </div>
+    </section>
+
+    <section class="pricing" id="tiers" aria-labelledby="pricing-heading">
+      <div class="wrap">
+        <div class="pricing-head">
+          <h2 id="pricing-heading">Three ways to join Batch 9.</h2>
+          <p>Read on your own, learn live, or learn live with the full kit. Each one includes everything in the one before it.</p>
+        </div>
+        <div class="tier-grid">
+          <article class="tier tier-main">
+            <h3>The Initiation</h3>
+            <p class="price">₹12,999</p>
+            <p class="tier-what">Everything in the Course, plus the complete kit at your door before practical day.</p>
+            <ul>
+              <li>20 candles in ten colours</li>
+              <li>14 ritual herbs</li>
+              <li>8 anointing oils, 15 ml each</li>
+              <li>Colour pens and a jute rope</li>
+              <li>Your first workings, guided in real time</li>
+            </ul>
+            <a class="btn btn-clay btn-large btn-block" href="https://rzp.io/rzp/WhAdvJ9" target="_blank" rel="noopener" data-tier="tier_3_initiation" data-loc="tier_card">Book the Initiation</a>
+            <p class="tier-fit">Kits are limited each round. The kit adds ₹6,000 to the Course.</p>
+          </article>
+          <article class="tier">
+            <h3>The Course</h3>
+            <p class="price">₹6,999</p>
+            <p class="tier-what">Everything in the Grimoire, plus the live teaching.</p>
+            <ul>
+              <li>All three live Zoom sessions</li>
+              <li>Guided workings and flame reading</li>
+              <li>A dedicated student group for questions</li>
+            </ul>
+            <a class="btn btn-line btn-block" href="https://rzp.io/rzp/qauitSBk" target="_blank" rel="noopener" data-tier="tier_2_course" data-loc="tier_card">Join the Course</a>
+            <p class="tier-fit">You bring your own candles, herbs and oils.</p>
+          </article>
+          <article class="tier">
+            <h3>The Grimoire</h3>
+            <p class="price">₹3,499</p>
+            <p class="tier-what">The full PDF, to study at your own pace.</p>
+            <ul>
+              <li>Element, colour, herb and oil correspondences</li>
+              <li>Anointing, dressing and petition writing</li>
+              <li>Flame reading, timing and disposal</li>
+            </ul>
+            <a class="btn btn-line btn-block" href="https://rzp.io/rzp/L8DKdmy" target="_blank" rel="noopener" data-tier="tier_1_grimoire" data-loc="tier_card">Get the Grimoire</a>
+            <p class="tier-fit">No live sessions or kit.</p>
+          </article>
+        </div>
+
+        <h3 class="after-heading">After you book</h3>
+        <ol class="after">
+          <li><b>You pay through Razorpay</b>Secure checkout, for whichever option you choose.</li>
+          <li><b>Your kit is packed and sent</b>For the Initiation, usually within 8 to 12 working days.</li>
+          <li><b>Dates are announced</b>Once enrollment closes. The practical waits until every kit has landed.</li>
+          <li><b>We meet on Zoom</b>Two days of theory, then the day you cast.</li>
+          <li><b>You keep asking</b>In your batch’s student group, as you continue your practice.</li>
+        </ol>
+        <p class="batch-status">Batches 1 to 7 are complete and Batch 8 is fully booked. <b>Batch 9 is enrolling now.</b></p>
+      </div>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-heading">
+      <div class="wrap faq-grid">
+        <div class="faq-head">
+          <h2 id="faq-heading">Questions people ask before joining.</h2>
+          <p>Something else on your mind? <a href="https://www.instagram.com/deeksha.witch/" target="_blank" rel="noopener">Message me on Instagram</a> or write to <a href="mailto:work@themoongoddess.in">work@themoongoddess.in</a>.</p>
+        </div>
+        <div class="faq-list">
+          <details><summary>When do the live classes happen?</summary><p>Three live sessions over Zoom: two full days of theory, then one practical day. Dates are announced once enrollment closes. The practical day is scheduled only after every student in the Initiation batch has received their kit. Please keep all three days available; the practical day may be later than the theory days.</p></details>
+          <details><summary>What if I cannot make the dates once they are announced?</summary><p>You can move to the next batch once, as long as you tell me at least one week before day one.</p></details>
+          <details><summary>Is this for beginners or experienced practitioners?</summary><p>Both. If you are new to spellwork, the theory days give you a clear foundation. If you already perform spells, you can deepen your understanding and refine your practice. The practical day brings everyone into the work together.</p></details>
+          <details><summary>Will the sessions be recorded?</summary><p>I plan to record all three live sessions, unless a technical issue prevents it. Recordings are shared only with enrolled students who miss a class because of an emergency. Please plan to attend live, since a recording cannot be guaranteed.</p></details>
+          <details><summary>How long does the kit take, and can it ship outside India?</summary><p>Kits usually leave within 8 to 12 working days, and yours reaches you before the practical day. I ship within India and internationally. International shipping is available at a nominal extra cost.</p></details>
+          <details><summary>I am taking the Course without the kit. What do I need?</summary><p>Your own candles, herbs and oils for the practical day. The theory days teach you which ones to choose and why.</p></details>
+          <details><summary>Can I upgrade to another option later?</summary><p>Yes. You can upgrade from the Grimoire to the Course, or from the Course to the Initiation, by paying the difference, as long as kits are still available and live sessions haven’t closed. Write in to receive a private upgrade link.</p></details>
+          <details><summary>How many spells will I learn?</summary><p>You’ll learn how to build and perform candle workings, rather than a fixed number of spells to copy. The framework can be applied to intentions including love, money, road opening and cord cutting.</p></details>
+          <details><summary>What kinds of spells are not included?</summary><p>Demonology-based spells are not taught or advocated in this workshop.</p></details>
+          <details><summary>Is it safe to do this at home?</summary><p>Yes, with care. The grimoire has its own section on setting up your altar and on fire safety. The first rule is the simplest one: never leave a burning candle unattended.</p></details>
+          <details><summary>Will I have guidance after the classes?</summary><p>Yes. Each batch has a dedicated student group where you can connect and ask questions as you continue your practice. I also personally answer your questions after the live classes.</p></details>
+          <details><summary>What if I only want the PDF?</summary><p>That’s what The Grimoire is for: the full written grimoire as a PDF, with no live sessions or kit. Read at your own pace and return when you’re ready for the live work.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-heading">
+      <div class="closing-photo"><img src="assets/blue-candle.webp" alt="A blue figure candle burning tall on Deeksha's altar" width="780" height="1387" loading="lazy" decoding="async"></div>
+      <div class="wrap closing-row">
+        <div class="closing-copy">
+          <p class="closing-line">Magick does not need to be complicated to be powerful. It needs clarity, consistency, and respect.</p>
+          <h2 id="closing-heading">Batch 9 is open now.</h2>
+          <div class="hero-actions">
+            <a class="btn btn-clay btn-large" href="https://rzp.io/rzp/WhAdvJ9" target="_blank" rel="noopener" data-tier="tier_3_initiation" data-loc="closing">Book the Initiation <span class="btn-price">₹12,999</span></a>
+            <a class="link-quiet" href="#tiers">Compare all three options</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer class="footer"><div class="container footer-top"><a class="footer-brand" href="#">THE MOON GODDESS<small>Witch · Priestess · Apothecary · Keeper of the Light</small></a><div><a href="https://www.instagram.com/deeksha.witch/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://themoongoddess.in" target="_blank" rel="noopener">Visit the shop ↗</a><a href="#faq">Questions</a></div></div><div class="container footer-bottom"><span>© The Moon Goddess · All Workings Reserved</span><a href="#">Back to the light ↑</a></div></footer>
-  <div class="mobile-enroll" hidden><span>Find your beginning<small>From ₹2,499</small></span><a class="button button-gold" href="#tiers">Explore tiers ↗</a></div>
-  <dialog class="video-dialog" aria-labelledby="video-title"><div class="dialog-top"><h2 id="video-title">A word from Deeksha</h2><button class="round-button" type="button" data-close aria-label="Close video">×</button></div><div id="video-mount"></div><p class="video-fallback">If the video doesn't load, <a href="https://www.youtube.com/watch?v=3xPYEyk8kXU" target="_blank" rel="noopener">watch on YouTube ↗</a></p></dialog>
-  <dialog class="review-dialog" aria-label="Student feedback full image"><div class="dialog-top"><span id="review-counter" aria-live="polite">Review 1 of 7</span><button class="round-button" type="button" data-close aria-label="Close student review">×</button></div><img id="review-full" alt=""><div class="dialog-bottom"><button class="button button-outline" id="review-prev" type="button">← Previous</button><button class="button button-outline" id="review-next" type="button">Next →</button></div></dialog>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p class="footer-brand"><span class="wordmark">Deeksha.witch</span>Witch, priestess, apothecary, keeper of the light</p>
+      <nav aria-label="Footer">
+        <a href="https://www.instagram.com/deeksha.witch/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://themoongoddess.in" target="_blank" rel="noopener">Visit the shop</a>
+        <a href="mailto:work@themoongoddess.in">work@themoongoddess.in</a>
+        <a href="#faq">Questions</a>
+        <a href="#">Back to top</a>
+      </nav>
+    </div>
+    <div class="wrap footer-legal">
+      <p>This workshop teaches a spiritual practice. What it brings is personal to each student and no outcome is guaranteed. It does not replace medical, legal or financial advice.</p>
+      <p>© 2026 Deeksha.witch, formerly The Moon Goddess. All workings reserved.</p>
+    </div>
+  </footer>
+
+  <!-- The page candle: on wide screens it burns down as you read. -->
+  <div class="burn" aria-hidden="true"><i class="burn-flame"></i><i class="burn-wax"></i><i class="burn-dish"></i></div>
+
+  <div class="sticky-buy" hidden>
+    <p>The Initiation<span>₹12,999, kit included</span></p>
+    <a class="btn btn-clay" href="https://rzp.io/rzp/WhAdvJ9" target="_blank" rel="noopener" data-tier="tier_3_initiation" data-loc="sticky_bar">Book now</a>
+  </div>
+
+  <dialog class="video-dialog" aria-labelledby="video-title"><div class="dialog-top"><h2 id="video-title">A word from Deeksha</h2><button class="close" type="button" data-close aria-label="Close video"></button></div><div id="video-mount"></div><p class="video-fallback">If the video doesn’t load, <a href="https://www.youtube.com/watch?v=3xPYEyk8kXU" target="_blank" rel="noopener">watch it on YouTube</a>.</p></dialog>
+  <dialog class="review-dialog" aria-label="Student message"><div class="dialog-top"><span id="review-counter" aria-live="polite">Message 1 of 7</span><button class="close" type="button" data-close aria-label="Close message"></button></div><div class="review-scroll"><img id="review-full" alt=""><div class="sr-only" id="review-text"></div></div><div class="dialog-bottom"><button class="btn btn-ghost" id="review-prev" type="button">Previous</button><button class="btn btn-ghost" id="review-next" type="button">Next</button></div></dialog>
 </body>
 </html>
