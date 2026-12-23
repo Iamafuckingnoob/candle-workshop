@@ -2,6 +2,7 @@
    Takes a real photo of lit candles and a list of where each flame sits in it,
    then relights the photo flame by flame. Nothing is drawn on top: every pixel
    comes from the photo, brightened or darkened by the candles near it.
+   The flames and candles stay perfectly still.
 
    flames: [x, y, height, candle] in the photo's own pixels.
      x, y    the bottom of the flame, where it meets the wick
@@ -20,14 +21,12 @@ varying vec2 v;
 uniform sampler2D photo;
 uniform vec2 size;
 uniform vec4 f[N];
-uniform float t;
 uniform float ambient;
 void main(){
-  vec2 p=v*size, q=p;
+  vec2 p=v*size;
   float num=0., den=0., keep=1.;
   for(int i=0;i<N;i++){
     vec4 c=f[i];
-    float k=float(i);
     vec2 d=p-c.xy;
     vec2 m=d+vec2(0.,c.z*.5);
     float w=c.z*c.z/(dot(m,m)+c.z*c.z*.5);
@@ -35,16 +34,11 @@ void main(){
     vec2 r=vec2(d.x,-d.y)/c.z;
     float zone=smoothstep(.62,.12,abs(r.x))*smoothstep(-.12,.12,r.y)*smoothstep(1.9,1.05,r.y);
     if(zone>0.){
-      float s=sin(t*2.1+k*1.7)*.5+sin(t*4.7+k*3.1)*.3+sin(t*8.9+k*5.3)*.2;
-      float g=sin(t*3.3+k*2.3)*.6+sin(t*7.1+k*4.1)*.4;
-      float up=max(r.y,0.);
-      q.x-=s*c.z*.15*zone*up*up;
-      q.y+=g*c.z*.10*zone*up;
       float core=smoothstep(.5,.1,abs(r.x))*smoothstep(-.18,.06,r.y)*smoothstep(1.55,1.,r.y);
       keep*=1.-core*(1.-min(c.w,1.));
     }
   }
-  vec3 col=texture2D(photo,q/size).rgb;
+  vec3 col=texture2D(photo,v).rgb;
   float L=num/den;
   float light=ambient+(1.-ambient)*L;
   float grey=dot(col,vec3(.3,.59,.11));
@@ -99,7 +93,7 @@ void main(){
       gl.bindTexture(gl.TEXTURE_2D, gl.createTexture());
       for (const [k, val] of [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR]]) gl.texParameteri(gl.TEXTURE_2D, k, val);
       try { gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, this.img); } catch { return this.giveUp(); }
-      this.u = Object.fromEntries(['crop', 'size', 'f', 't', 'ambient'].map(n => [n, gl.getUniformLocation(prog, n)]));
+      this.u = Object.fromEntries(['crop', 'size', 'f', 'ambient'].map(n => [n, gl.getUniformLocation(prog, n)]));
       this.w = +this.img.getAttribute('width'); this.h = +this.img.getAttribute('height');
       gl.uniform2f(this.u.size, this.w, this.h);
       gl.uniform1f(this.u.ambient, .07);
@@ -197,32 +191,30 @@ void main(){
       const gl = this.gl;
       this.time = time;
       this.flames.forEach(([x, y, h, c], i) => {
-        const s = Math.sin(time * 3.1 + i * 2.7) * .6 + Math.sin(time * 7.7 + i * 1.3) * .4;
-        this.data.set([x, y, h, this.level[c] * (1 + s * .07) + this.kick[c] * .5 * this.level[c]], i * 4);
+        this.data.set([x, y, h, this.level[c] * (1 + this.kick[c] * .5)], i * 4);
       });
       gl.uniform4fv(this.u.f, this.data);
-      gl.uniform1f(this.u.t, time);
       gl.drawArrays(gl.TRIANGLES, 0, 3);
     }
 
-    /* If a phone struggles, draw fewer pixels. If it still struggles, keep the
-       altar lit but still, and only move when a candle is tapped. */
+    /* If a phone struggles while candles are being lit, draw fewer pixels. */
     ease(gap) {
       /* A frame should take about 33 ms. A late one counts once, a badly stalled one counts
          three times, a good one takes one back. Five against it and the quality steps down. */
       this.slow = Math.max(0, this.slow + (gap > 250 ? 3 : gap > 60 ? 1 : -1));
       if (this.slow < 5) return;
       this.slow = 0;
-      if (this.budget > 2.5e5) { this.budget /= 2; this.resize(); } else this.resting = true;
+      if (this.budget > 2.5e5) { this.budget /= 2; this.resize(); }
     }
 
-    /* About 30 frames a second is plenty for a candle, and kinder to a phone. */
+    /* The photo itself never moves: only the light changes. So this draws while a candle
+       is being lit or put out, then stops completely and costs the phone nothing. */
     loop() {
       if (this.running || this.dead) return;
       this.running = true; this.last = 0;
       let settled = false;
       const step = now => {
-        if (this.dead || !this.visible || document.hidden || (this.resting && settled)) { this.running = false; return; }
+        if (this.dead || !this.visible || document.hidden || settled) { this.running = false; return; }
         requestAnimationFrame(step);
         const gap = now - this.last;
         if (gap < 31) return;

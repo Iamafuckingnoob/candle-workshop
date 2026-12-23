@@ -27,10 +27,10 @@
   <link rel="preload" href="assets/rozha-one.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/deeksha-fraktur.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=10">
+  <link rel="stylesheet" href="styles.css?v=11">
   <script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'WebGLRenderingContext'in window){document.documentElement.classList.add('lighting');setTimeout(function(){document.documentElement.classList.remove('lighting')},5000)}</script>
-  <script src="altar.js?v=3" defer></script>
-  <script src="script.js?v=8" defer></script>
+  <script src="altar.js?v=4" defer></script>
+  <script src="script.js?v=9" defer></script>
   <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -298,7 +298,7 @@
     <section class="initiation" id="initiation" aria-labelledby="initiation-heading">
       <div class="wrap initiation-head">
         <h2 id="initiation-heading">The Initiation is the course, plus everything you will cast with.</h2>
-        <p>I source, pack and bless every kit myself before it ships. It reaches you before practical day, so you light your first candle with me, with the right tools in your hands.</p>
+        <p>We make, pack and bless every kit ourselves before it ships. It reaches you before practical day, so you light your first candle with me, with the right tools in your hands.</p>
       </div>
 
       <div class="cabinet">
@@ -480,7 +480,7 @@
     <path d="M270 400c4-2 12-1 18 1" fill="none" stroke="#f1949c" stroke-width="1.300" stroke-linecap="round" opacity=".55"/>
   </g>
   <g class="fire d3">
-    <g class="flick"><path d="M240 46c5 28 24 46 24 74 0 18-11 30-24 30s-24-12-24-30c0-28 19-46 24-74z" fill="url(#fl)"/><path d="M240 104c3 11 10 17 10 28 0 9-5 14-10 14s-10-5-10-14c0-11 7-17 10-28z" fill="#fffdf2"/></g>
+    <g><path d="M240 46c5 28 24 46 24 74 0 18-11 30-24 30s-24-12-24-30c0-28 19-46 24-74z" fill="url(#fl)"/><path d="M240 104c3 11 10 17 10 28 0 9-5 14-10 14s-10-5-10-14c0-11 7-17 10-28z" fill="#fffdf2"/></g>
   </g>
   <circle class="d3" cx="241" cy="147" r="2.200" fill="#ffb14a"/>
 </svg>
@@ -520,8 +520,10 @@
           <h2 id="grimoire-heading">Open the Grimoire.</h2>
           <p>It comes with all three options. This is what is written inside.</p>
         </div>
-        <div class="book">
-          <div class="page">
+        <!-- Four pages. script.js turns them: two at a time on a computer, one at a time on a phone.
+             Without JavaScript all four simply lie open. -->
+        <div class="book" id="book">
+          <div class="page left">
             <h3>Part one, the working</h3>
             <ul>
               <li>The five elements</li>
@@ -529,6 +531,12 @@
               <li>Candle shapes, from skull and couple to key and owl</li>
               <li>Cleansing, charging and carving</li>
               <li>Anointing, and an oil for each intention</li>
+            </ul>
+          </div>
+          <div class="leaf">
+          <div class="page right">
+            <h3 class="cont">Part one, continued</h3>
+            <ul>
               <li>Dressing the candle with herbs</li>
               <li>Writing a petition, with real examples</li>
               <li>Planetary symbols and the runes</li>
@@ -536,7 +544,8 @@
               <li>Reading the flame</li>
             </ul>
           </div>
-          <div class="page">
+          <div class="page left">
+            <h3 class="cont">Part one, continued</h3>
             <ul>
               <li>Your altar and fire safety</li>
               <li>The candle ritual in eleven steps</li>
@@ -545,12 +554,20 @@
               <li>Spell structures for money, love, protection, cleansing, courage, success and cord cutting</li>
               <li>When a spell does not move</li>
             </ul>
+          </div>
+          </div>
+          <div class="page right">
             <h3>Part two, calling in and calling out</h3>
             <ul>
               <li>Invocation and evocation</li>
               <li>The beings of the elements</li>
             </ul>
           </div>
+        </div>
+        <div class="book-turn" hidden>
+          <button class="turn-btn" type="button" id="page-back">Back</button>
+          <p><span id="turn-hint">Tap the page to turn it</span><span id="page-count" aria-live="polite"></span></p>
+          <button class="turn-btn" type="button" id="page-next">Turn the page</button>
         </div>
         <div class="book-foot">
           <p>Want to read on your own first? The PDF is available by itself, and you can upgrade to the live sessions later by paying the difference.</p>

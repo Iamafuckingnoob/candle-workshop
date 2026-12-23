@@ -102,9 +102,9 @@
       if (was === on) return;
       p.querySelectorAll('.wax').forEach(wax => {
         /* Put out: it stays as short as it burned. Lit again: it starts as a fresh candle. */
-        if (was) { wax.style.height = getComputedStyle(wax).height; return; }
-        wax.style.transition = 'none'; wax.style.height = 'var(--tall)'; wax.offsetHeight;
-        wax.style.transition = ''; requestAnimationFrame(() => { wax.style.height = ''; });
+        if (was) { wax.style.transform = getComputedStyle(wax).transform; return; }
+        wax.style.transition = 'none'; wax.style.transform = 'none'; wax.offsetHeight;
+        wax.style.transition = ''; requestAnimationFrame(() => { wax.style.transform = ''; });
       });
       p.setAttribute('aria-pressed', on);
     });
@@ -124,11 +124,11 @@
   /* The first pair waits at full height and starts burning when the shelf is seen. */
   if ('IntersectionObserver' in window) {
     const first = $$('.pair[aria-pressed="true"] .wax');
-    first.forEach(w => { w.style.transition = 'none'; w.style.height = 'var(--tall)'; });
+    first.forEach(w => { w.style.transition = 'none'; w.style.transform = 'none'; });
     const shelf = new IntersectionObserver(es => {
       if (!es.some(e => e.isIntersecting)) return;
       shelf.disconnect();
-      first.forEach(w => { w.style.transition = ''; if (w.closest('.pair').getAttribute('aria-pressed') === 'true') w.style.height = ''; });
+      first.forEach(w => { w.style.transition = ''; if (w.closest('.pair').getAttribute('aria-pressed') === 'true') w.style.transform = ''; });
     }, {threshold: .35});
     shelf.observe($('.candles'));
   }
@@ -156,6 +156,40 @@
     burnWax.style.transform = `scaleY(${left.toFixed(4)})`;
     burnFlame.style.transform = `translateY(${(150 * (1 - left)).toFixed(1)}px)`;
   }
+
+  /* ---------- The Grimoire: tap, swipe or use the buttons to turn a page ---------- */
+  const book = $('#book'), leaf = $('.leaf'), pages = $$('#book .page'), narrow = matchMedia('(max-width: 760px)');
+  const back = $('#page-back'), next = $('#page-next');
+  let page = 0, swipeFrom = null, swiped = false;
+  pages.forEach((p, i) => { p.style.zIndex = pages.length - i; if (i < 3) p.insertAdjacentHTML('beforeend', '<i class="curl"></i>'); });
+  function showPage() {
+    if (!narrow.matches) page = page < 2 ? 0 : 2;
+    pages.forEach((p, i) => p.classList.toggle('over', i < page));
+    leaf.classList.toggle('over', page > 1);
+    const end = narrow.matches ? 3 : 2;
+    back.disabled = page === 0; next.disabled = page >= end;
+    $('#page-count').textContent = narrow.matches ? `Page ${page + 1} of 4` : page ? 'Pages 3 and 4 of 4' : 'Pages 1 and 2 of 4';
+    $('#turn-hint').textContent = page >= end ? 'That is the last page' : matchMedia('(pointer: coarse)').matches ? 'Tap the page to turn it' : 'Click the page to turn it';
+  }
+  function turn(way) {
+    const to = page + way * (narrow.matches ? 1 : 2);
+    if (to < 0 || to > 3) return;
+    page = to; showPage(); trackEvent('grimoire_page_turned', {page: page + 1});
+  }
+  book.classList.add('turns'); $('.book-turn').hidden = false; showPage();
+  narrow.addEventListener('change', showPage);
+  back.addEventListener('click', () => turn(-1)); next.addEventListener('click', () => turn(1));
+  book.addEventListener('pointerdown', e => { swipeFrom = e.clientX; swiped = false; });
+  book.addEventListener('pointermove', e => {
+    if (swipeFrom === null || swiped || Math.abs(e.clientX - swipeFrom) < 36 || (e.pointerType === 'mouse' && !e.buttons)) return;
+    swiped = true; turn(e.clientX < swipeFrom ? 1 : -1);
+  });
+  ['pointerup', 'pointercancel'].forEach(n => book.addEventListener(n, () => { swipeFrom = null; }));
+  book.addEventListener('click', e => {
+    if (swiped) { swiped = false; return; }
+    const b = book.getBoundingClientRect();
+    turn(e.clientX - b.left < b.width * (narrow.matches ? .28 : .5) ? -1 : 1);
+  });
 
   /* ---------- Dialogs ---------- */
   const videoDialog = $('.video-dialog'), reviewDialog = $('.review-dialog'), videoMount = $('#video-mount'), reviewImage = $('#review-full');
